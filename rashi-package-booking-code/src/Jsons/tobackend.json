@@ -1,0 +1,78 @@
+{
+  "bid": 1744781476,
+  "bti": "16 Apr 2025 11: 01: 16",
+
+  "name": "test",
+
+  "campId": "69",
+
+  "phone": "6361950488",
+  "altph": "9743157450",
+  "email": "test@gmail.com",
+
+  "resort-id": "1",
+  "date": "23 April 2025",
+  "checkout_date": "22 April 2025",
+
+  "grandTotal": "990",
+  "coupon": "NEWYEAR2025",
+  
+  "packages_id": [23, 1],
+  "adults_bf_33": 2,
+  "adults_wbf_33": 1,
+  "kids_bf_33": 1,
+  "kids_wbf_33": 0,
+  "adults_bf_23": 2,
+  "adults_wbf_23": 1,
+  "kids_bf_23": 1,
+  "kids_wbf_23": 0,
+  "adults_bf_1": 2,
+  "adults_wbf_1": 1,
+  "kids_bf_1": 1,
+  "kids_wbf_1": 0,
+  "adults_bf_4": 2,
+  "adults_wbf_4": 1,
+  "kids_bf_4": 1,
+  "kids_wbf_4": 0
+}
+
+$request = array(
+      'bid' => 1744781476,
+      'bti' => '16 Apr 2025 11: 01: 16',
+      'name'=>'test',
+      'campId'=>'69',
+      'phone'=>'6361950488',
+      'altph'=>'9743157450',
+      'email'=>'test@gmail.com',
+      'resort-id'=>'1',
+      'date'=>'23 April 2025',
+      'checkout_date'=>'22 April 2025',
+      'grandTotal'=>'990',
+      'coupon'=>'NEWYEAR2025',
+  // changes to the JSON
+      'packages_id' => '{
+    23,
+    1
+  }',
+  // package 33
+      'adults_bf_33' => 2,
+      'adults_wbf_33' => 1,
+      'kids_bf_33' => 1,
+      'kids_wbf_33' => 0,
+  // package 23
+      'adults_bf_23' => 2,
+      'adults_wbf_23' => 1,
+      'kids_bf_23' => 1,
+      'kids_wbf_23' => 0,
+  // package 1
+      'adults_bf_1' => 2,
+      'adults_wbf_1' => 1,
+      'kids_bf_1' => 1,
+      'kids_wbf_1' => 0,
+  // package 4
+      'adults_bf_4' => 2,
+      'adults_wbf_4' => 1,
+      'kids_bf_4' => 1,
+      'kids_wbf_4' => 0,
+   
+   );

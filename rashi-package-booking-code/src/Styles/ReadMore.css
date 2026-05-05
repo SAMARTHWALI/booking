@@ -1,0 +1,376 @@
+/* PackageDetails.css */
+
+.package-details-container {
+  max-width: 56vw;
+  height: fit-content;
+  margin: 0 auto;
+  background-color: white;
+  border-radius: 1.15vw;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  animation: slideDown 0.5s ease-in-out;
+  position: relative;
+  text-align: left;
+
+  box-sizing: border-box;
+  padding: 0.5vw 2vw;
+}
+
+@keyframes slideDown {
+  from {
+    max-height: 0;
+    opacity: 0;
+  }
+  to {
+    max-height: 2000px;
+    opacity: 1;
+  }
+}
+
+.package-details-content {
+  padding: 0 0 20px 0;
+}
+
+/* Ribbon Header Styling */
+.ribbon-header {
+  position: relative;
+  text-align: center;
+  /* background: url('../Assets/ReadMore/Frame.png') no-repeat center center; */
+  color: white;
+  /* background-size: 70% 100%; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ribbon-header span {
+  box-sizing: border-box;
+  color: white;
+  background-color: #D6A73A;
+  font-size: 1.05vw;
+  padding: 0.9vw 1.5vw;
+  border-radius: 1.15vw;
+  font-weight: bold;
+  height: fit-content;
+  width: fit-content;
+}
+
+/* Pricing Table */
+.pricing-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+.pricing-row {
+  display: flex;
+  border: 1px solid #d4b895;
+}
+
+.pricing-cell {
+  flex: 1;
+  padding: 12px;
+  text-align: center;
+  border-right: 1px solid #d4b895;
+  font-size: 16px;
+  color: #6C440C;
+}
+
+.pricing-cell:last-child {
+  border-right: none;
+}
+
+.full-width .pricing-cell {
+  width: 100%;
+}
+
+/* Includes Table */
+.includes-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.includes-row {
+  display: flex;
+  border: 1px solid #d4b895;
+  border-top: none;
+}
+
+.includes-row:first-child {
+  border-top: 1px solid #d4b895;
+}
+
+.includes-cell {
+  padding: 0.7vw;
+  font-size: 1vw;
+  color: #6C440C;
+}
+
+.includes-cell.label {
+  flex: 0 0 150px;
+  font-weight: bold;
+  border-right: 1px solid #d4b895;
+  background-color: rgba(212, 184, 149, 0.2);
+}
+
+/* Notes Section */
+.notes-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2vw;
+  padding: 0 1vw;
+}
+
+.notes-column {
+  flex: 1;
+  min-width: 30vw;
+}
+
+.notes-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1vw;
+  margin-bottom: 15px;
+  color: #6C440C;
+  border-bottom: 2px solid;
+  padding-bottom: 5px;
+}
+
+.notes-heading img {
+  vertical-align: middle;
+}
+
+.notes-list {
+  list-style-type: none;
+  padding-left: 0.5vw;
+  margin: 0;
+}
+
+.notes-list li {
+  position: relative;
+  padding: 5px 0 5px 25px;
+  color: #6C440C;
+  line-height: 1.5;
+}
+
+.notes-list li::before {
+  content: ">";
+  position: absolute;
+  left: 0;
+  font-size: 0.5vw;
+  line-height: 1;
+}
+
+/* Read Less Button */
+.read-less-button {
+  text-align: center;
+  margin-top: 1.7vw;
+  font-size: 1.15vw;
+  cursor: pointer;
+  color: #6C440C;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.read-less-button:hover {
+  color: #a17d4a;
+}
+
+.ribbon-header {
+  padding: 0.625vw 0;
+  margin: 1.042vw 0;
+  height: 3.125vw;
+}
+
+.pricing-cell {
+  padding: 0.625vw;
+  font-size: 1.02vw;
+}
+
+.includes-cell{
+    font-size: 1.05vw;
+}
+
+.includes-cell.label {
+  flex: 0 0 7.812vw;
+}
+
+.notes-column {
+  min-width: 13.021vw;
+  border: 1px solid #6C440C;
+  border-radius: 1vw;
+  box-sizing: border-box;
+  padding: 0.75vw 0.75vw;
+}
+
+.notes-heading {
+  font-size: 1.5vw;
+  margin-bottom: 0.781vw;
+  border-bottom: 0.104vw solid;
+  padding-bottom: 0.26vw;
+}
+
+.notes-list li{
+    font-size: 1.07vw;
+}
+
+.notes-list li::before {
+  font-size: 1.5vw;
+}
+
+/* .activity-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 8px 16px;
+}
+.activity-item {
+  padding: 4px 0;
+} */
+
+.toggle-btn {
+  background-color: transparent;
+  color: #007bff;
+  border: none;
+  cursor: pointer;
+  margin-bottom: 0.4vw;
+  font-size: 1.05vw;
+}
+
+.activity-list {
+  padding-left: 0.833vw;
+  margin: 0;
+}
+
+/* Responsive styles */
+@media (max-width: 992px) {
+  .package-details-container {
+    max-width: 80vw;
+  }
+}
+
+@media (max-width: 768px) {
+  .package-details-container {
+    max-width: 90vw;
+    margin-bottom: 2vw;
+  }
+  
+  .pricing-row, .includes-row {
+    flex-direction: column;
+  }
+  
+  .pricing-cell, .includes-cell {
+    border-right: none;
+    border-bottom: 1px solid #d4b895;
+  }
+  
+  .pricing-cell:last-child, .includes-cell:last-child {
+    border-bottom: none;
+  }
+  
+  .includes-cell.label {
+    flex: 1;
+    border-right: none;
+    border-bottom: 1px solid #d4b895;
+  }
+  
+  .notes-container {
+    flex-direction: column;
+  }
+}
+@media (max-width: 1025px) and (orientation: portrait) {
+
+  .ribbon-header {
+    padding-bottom: 0.5vw;
+  }
+  .includes-table {
+    padding-bottom: 0.5vw;
+  }
+  .ribbon-header span {
+    font-size: 1.5vw;
+    padding: 0.6vw 2.5vw;
+    border-radius: 1vw;
+  }
+  .includes-cell,.pricing-cell{
+    font-size: 1.5vw;
+  }
+  .notes-list li {
+    font-size: 1.5vw;
+  }
+  .notes-list li::before {
+      font-size: 1.5vw;
+  }
+  .read-less-button{
+    font-size: 2vw;
+  }
+  .package-details-container {
+    padding: 1vw 3vw;
+  }
+  .toggle-btn {
+    font-size: 1.5vw;
+  }
+    .activity-list {
+    padding-left: 2.833vw
+  }
+  .notes-list {
+    padding-left: 1vw;
+  }
+}
+
+@media(max-width:480px){
+  .ribbon-header {
+    padding-bottom: 4vw;
+  }
+  .includes-table {
+    padding-bottom: 3vw;
+  }
+  .ribbon-header span {
+    font-size: 3.7vw;
+    padding: 1vw 3vw;
+    border-radius: 2vw;
+  }
+  .includes-cell,.pricing-cell{
+    font-size: 3.5vw;
+  }
+  .notes-list li {
+    font-size: 3.5vw;
+  }
+  .notes-list li::before {
+      font-size: 3.5vw;
+      margin-top: 1vw;
+  }
+  .read-less-button{
+    font-size: 3.5vw;
+    margin-top: 5vw;
+  }
+  .package-details-container {
+    padding: 8vw 5vw;
+    border-radius: 3vw;
+  }
+  .toggle-btn {
+    font-size: 3vw;
+  }
+  .activity-list {
+    padding-left: 5.833vw
+  }
+  .package-details-content {
+    padding: 0 0 0 0;
+  }
+  .includes-cell.label {
+    padding: 2vw;
+  }
+  .pricing-cell:last-child, .includes-cell:last-child {
+    padding: 2vw;
+  }
+  .notes-column { 
+    padding-right: 3vw;
+    padding-left: 3vw;
+    padding-top: 3vw;
+    padding-bottom: 3vw;
+    border-radius: 3vw;
+  }
+
+}

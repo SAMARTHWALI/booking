@@ -1,0 +1,290 @@
+.PaySummary-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background-color: white;  
+  border-radius: 0.5vw;
+}
+
+.PaySummary-card {
+  background-color: #D6A73A;
+  border-radius: 1vw;
+  box-sizing: border-box;
+  padding: 1.25vw 1.5vw;
+  width: 86%;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 0.3vw 0.6vw rgba(0, 0, 0, 0.1);
+  color: #fff;
+}
+.PaySummary-Counters-box{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1vw;
+    padding-top: 2vw;
+    margin-bottom: 4vw;
+}
+.PaySummary-box-line {
+  width: 4vw;
+  height: 0.2vw; /* Or a fixed height if needed */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.PaySummary-box-line img {
+  width: 100%;
+  height: auto; /* maintains aspect ratio */
+  object-fit: contain; /* or 'cover' depending on your need */
+}
+.PaySummary-Counters-box-circle{
+    height: 3vw;
+    width: 3vw;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #EDEDED;
+    color: #8F8F8F;
+    font-size: 1vw;
+    font-weight: 600;
+  }
+  .PaySummary-Counters-box-circle-1{
+  height: 3vw;
+  width: 3vw;
+  font-size: 1.1vw;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+    background-color: #D6A73A;
+    color: white;
+}
+
+.PaySummary-title {
+  font-size: 1.15vw;
+  font-weight: 500;
+  color: #fff;
+}
+
+.PaySummary-amount {
+  font-size: 2vw;
+  font-weight: bold;
+  color: #1A3C40;
+  margin-bottom: 1vw;
+}
+
+.PaySummary-description {
+    font-size: 0.85vw;
+    color: #f5f5f5;
+    margin-bottom: 1vw;
+}
+
+.PaySummary-note {
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 0.7vw;
+    padding: 1vw;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.PaySummary-note-icon {
+    height: 1vw;
+    margin-bottom: 0.5vw;
+}
+
+.PaySummary-note-text {
+    font-size: 0.8vw;
+  margin: 0;
+  color: #fff;
+}
+
+.PaySummary-buttons {
+  display: flex;
+  justify-content: space-between;
+  gap: 1vw;
+  margin-top: 1vw;
+  margin-bottom: 2vw;
+}
+
+.PaySummary-cancel {
+  /* flex: 1; */
+  height: 3vw;
+  width: 9.5vw;
+  background-color: #ffffff;
+  color: #ff1744;
+  border: 0.1vw solid #ff1744;
+  border-radius: 0.5vw;
+  font-size: 0.8vw;
+  cursor: pointer;
+}
+
+.PaySummary-cancel:hover {
+    background-color: #ff1744;
+    color: white;
+    transform: translateY(-0.2vw);
+    box-shadow: 0 0.4vw 1vw rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.PaySummary-checkout {
+    height: 3vw;
+    width: 9.5vw;
+    background-color: #D6A73A;
+  color: #ffffff;
+  border: none;
+  border-radius: 0.5vw;
+  font-weight: 500;
+  font-size: 0.8vw;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5vw;
+}
+
+.PaySummary-checkout:hover {
+    background-color: #e4b849;
+    transform: translateY(-0.2vw);
+    box-shadow: 0 0.4vw 1vw rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.PaySummary-arrow {
+  font-size: 1.3vw;
+}
+
+  @media (max-width: 1025px) and (orientation: portrait) {
+    .PaySummary-container {
+      width: 73vw;
+      border-radius: 1vw;
+      padding: 1vw;
+      }
+      .PaySummary-Counters-box-circle-1,.PaySummary-Counters-box-circle {
+        height: 6vw;
+        width: 6vw;
+        font-size: 2vw;
+      }
+      .PaySummary-box-line {
+        width: 5vw;
+      }
+      .PaySummary-card {
+        width: 90%;
+        border-radius: 1vw;
+      }
+      .PaySummary-title {
+        font-size: 1.5vw;
+      }
+      .PaySummary-amount {
+        font-size: 3vw;
+        margin-bottom: 2vw
+      }
+      .PaySummary-Counters-box {
+        margin-bottom: 2vw;
+      }
+      .PaySummary-description {
+        font-size: 1.5vw;
+      }
+      .PaySummary-note-text {
+        font-size: 1.5vw;
+      }
+  
+      .PaySummary-note-icon {
+      height: 1.5vw;
+      }
+      .PaySummary-checkout {
+        height: 5vw;
+        width: 20vw;
+        font-size: 2vw;
+        border-radius: 1vw;  
+      }
+      .PaySummary-cancel {
+        height: 5vw;
+        width: 20vw;
+        font-size: 2vw;
+        border-radius: 1vw;  
+      }
+      .PaySummary-buttons {
+        margin-top: 2vw;
+        gap: 2vw;
+      }
+      .PaySummary-arrow {
+        font-size: 2.3vw;
+      }
+
+
+  }
+
+@media(max-width:480px) {
+  .PaySummary-container {
+    width: 91vw;
+    border-radius: 2vw;
+    padding: 2vw;
+    }
+    .PaySummary-Counters-box-circle-1,.PaySummary-Counters-box-circle {
+      height: 15vw;
+      width: 15vw;
+      font-size: 4vw;
+    }
+
+    .PaySummary-Counters-box{
+      padding-top: 4vw;
+      margin-bottom: 5vw;
+      gap: 3vw;
+    }
+    .PaySummary-box-line {
+      width: 15vw;
+    }
+    .PaySummary-card {
+      width: 95%;
+      border-radius: 3vw;
+      padding: 6vw;
+    }
+    .PaySummary-note {
+      border-radius: 2vw;
+      padding: 3vw;
+    }
+    .PaySummary-title {
+      font-size: 3vw;
+    }
+    .PaySummary-amount {
+      font-size: 7vw;
+      margin-bottom: 3vw;
+    }
+    .PaySummary-description {
+      font-size: 3vw;
+    }
+    .PaySummary-note-text {
+      font-size: 3vw;
+    }
+
+    .PaySummary-note-icon {
+    height: 3vw;
+    }
+    .PaySummary-checkout {
+      height: 10vw;
+      width: 41.5vw;
+      font-size: 3.5vw;
+      border-radius: 1.5vw;  
+    }
+    .PaySummary-cancel {
+      height:10vw;
+      width: 41.5vw;
+      font-size: 3.5vw;
+      border-radius: 1.5vw;  
+    }
+    .PaySummary-arrow {
+      font-size: 3.3vw;
+    }
+    .PaySummary-buttons {
+      margin-top: 5vw;
+      margin-bottom: 5vw;
+      gap: 2vw;
+    }
+}

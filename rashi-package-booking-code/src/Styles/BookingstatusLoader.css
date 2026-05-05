@@ -1,0 +1,90 @@
+/* src/Styles/BookingStatusModal.css */
+.Loader-BookingStatuspage-modal {
+  background-color: white;
+  border-radius: 1vw;
+  box-shadow: 0 0.4vw 2vw rgba(0, 0, 0, 0.1);
+  width: 100%;
+  height: 100%;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  /* padding: 2vw; */
+  text-align: center;
+  z-index: 999;
+}
+
+.Loader-BookingStatuspage-heading {
+  font-size: 2vw;
+  font-weight: 600;
+  color: #D6A73A;
+  margin-bottom: 1vw;
+}
+
+.Loader-BookingStatuspage-subtext {
+  font-size: 1vw;
+  color: #333c57;
+  margin-bottom: 2vw;
+}
+
+.Loader-BookingStatuspage-loader {
+  width: 4vw;
+  height: 4vw;
+}
+
+.Loader-BookingStatuspage-spinner {
+  width: 100%;
+  height: 100%;
+  animation: rotate 2s linear infinite;
+}
+
+.Loader-BookingStatuspage-track {
+  stroke: #dcdcdc;
+}
+
+.Loader-BookingStatuspage-progress {
+  stroke: #c69722;
+  stroke-linecap: round;
+  transform: rotate(-90deg);
+  transform-origin: 50% 50%;
+  transition: stroke-dashoffset 0.2s linear;
+}
+
+@keyframes rotate {
+  100% {
+    transform: rotate(360deg);
+  }
+}
+  @media (max-width: 1025px) and (orientation: portrait) {
+    .Loader-BookingStatuspage-heading {
+      font-size: 4vw;
+      margin-bottom: 3vw;
+    }
+    .Loader-BookingStatuspage-subtext {
+      font-size: 2vw;
+      margin-bottom: 10vw;
+    }
+    .Loader-BookingStatuspage-loader {
+      width: 8vw;
+      height: 8vw;
+    }
+  }
+
+@media(max-width:480px){
+  .Loader-BookingStatuspage-modal{
+    border-radius: 3vw;
+  }
+  .Loader-BookingStatuspage-heading {
+    font-size: 6vw;
+    margin-bottom: 5vw;
+  }
+  .Loader-BookingStatuspage-subtext {
+    font-size: 4vw;
+    margin-bottom: 10vw;
+  }
+  .Loader-BookingStatuspage-loader {
+    width: 20vw;
+    height: 20vw;
+  }
+}

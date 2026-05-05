@@ -1,0 +1,509 @@
+.Summary-container{
+    width: 23.84vw;
+    max-width: 23.84vw;
+    border-radius: 1.15vw;
+    /* background-color: white; */
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 1vw;
+}
+
+.Summary-container-top{
+    background-color: white;
+    border-radius: 1.15vw;
+    width: 100%;
+}
+
+.Summary-sub-container-1,
+.Summary-sub-container-2{
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+    max-width: 23.84vw;
+    padding: 1.5vw 1.75vw;
+    border-radius: 1.15vw;
+
+    gap: 1vw;
+}
+
+.Summary-sub-container-2{
+    padding-top: 0;
+}
+
+.Summary-sub-container-1-header{
+    font-size: 1.05vw;
+    font-weight: 500;
+    width: 100%;
+    padding-bottom: 0.75vw;
+    border-bottom: 1px solid #E6E6E6;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    flex-direction: row;
+}
+
+.Summary-sub-container-1-content-container{
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    flex-direction: column;
+    gap: 0.7vw;
+    width: 100%;
+}
+
+.Summary-sub-container-1-content-card{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: row;
+    font-size: 0.9vw;
+    width: 100%;
+}
+
+.Summary-sub-container-1-content-card-title{
+    color: #767A85;
+}
+
+.Summary-sub-container-1-content-card-value{
+    font-weight: 500;
+}
+
+.Summary-sub-container-1-content-card-person-icons-section{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 0.5vw;
+}
+
+.Summary-sub-container-1-content-card-person-icons-card{
+    background-color: #F6F6F6;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    gap: 1vw;
+    padding: 0.15vw;
+    padding-right: 1.1vw;
+    border-radius: 1vw;
+}
+
+.Summary-sub-container-1-content-card-for-person-count{
+    align-items: flex-start;
+}
+
+.Summary-sub-container-1-content-card-person-icon{
+    height: 1.8vw;
+    width: 1.8vw;
+}
+
+.Summary-sub-container-1-content-card-person-value{
+    width: 100%;
+}
+
+.Summary-sub-coupon-code-section{
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: row;
+    width: 100%;
+
+    padding: 0.5vw 1vw;
+
+    border-radius: 0.5vw;
+
+    background-color: #FBFBFB;
+    border: 2px solid #b3b3b3;
+}
+
+.Summary-sub-coupon-code-section input{
+    background-color: transparent;
+    border: none;
+    outline: none;
+    font-size: 0.9vw;
+    color: #838383;
+}
+
+.Summary-sub-coupon-code-section-icon{
+    height: 1.5vw;
+    width: 1.5vw;
+}
+
+.Summary-sub-coupon-code-section-arrow-icon{
+    height: 0.95vw;
+    width: 0.95vw;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+.Summary-sub-coupon-code-section-arrow-icon:hover{
+  transform: scale(1.25);
+  transition: 0.4s;
+}
+
+.Summary-sub-container-grand-total-header-border-handler{
+    padding-top: 0.75vw;
+    padding-bottom: 0;
+    border-top: 1px solid #E6E6E6;
+    border-bottom: none;
+}
+
+.Summary-sub-container-grand-total-icon-and-price-holder{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    gap: 0.5vw;
+}
+
+.Summary-sub-grand-total-icon{
+    height: 1.5vw;
+    width: 1.5vw;
+}
+
+.Summary-container-bottom{
+    box-sizing: border-box;
+    background-color: white;
+    width: 100%;
+    height: fit-content;
+    border-radius: 1.15vw;
+    padding: 1.4vw 1.65vw;
+    font-size: 0.9vw;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: column;
+    gap: 0.5vw;
+}
+
+.Summary-container-bottom-highlighter{
+    color: #D6A73A;
+}
+
+.Summary-container-bottom-highlighter:hover{
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.Summary-container-bottom-terms-and-condition-button-holder{
+    box-sizing: border-box;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+}
+
+.Summary-container-bottom-terms-and-condition-button-holder button {
+    background-color: #D6A73A;
+    width: 100%;
+    font-size: 1vw;
+    font-weight: 500;
+    padding: 1vw;
+    color: white;
+    border: none;
+    border-radius: 0.5vw;
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.Summary-container-bottom-terms-and-condition-button-holder button:hover {
+    background-color: #e4b849;
+    transform: translateY(-0.2vw);
+    box-shadow: 0 0.4vw 1vw rgba(0, 0, 0, 0.2);
+}
+
+.Summary-container-bottom-terms-and-condition-section input[type="checkbox"] {
+    width: 0.9vw;
+    height: 0.9vw;
+    border: 1px solid #ccc;
+    border-radius: 0.2vw;
+    background-color: #fff;
+    accent-color: #d4a437;
+    cursor: pointer;
+    position: relative;
+  }
+
+  .Summary-container-bottom-counts-container{
+    display: none;
+  }
+
+  /* Add these styles to your Summary.css file */
+
+/* Popup overlay */
+.terms-popup-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+  }
+  
+  /* Popup container */
+  .terms-popup-container {
+    position: relative;
+    background-color: white;
+    border-radius: 6px;
+    padding: 2rem;
+    width: 57.55vw;
+    height: 45vw;
+    max-height: 45vw;
+    overflow: auto;
+    max-height: 90vh;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Close button */
+  .terms-popup-close-button {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    font-weight: bold;
+    cursor: pointer;
+    color: #6b4e16;
+  }
+  
+  /* Terms content container */
+  .terms-content {
+    color: #6b4e16;
+    font-size: 1.15vw;
+  }
+  
+  /* Headings */
+  .terms-heading {
+    font-size: 1.25vw;
+    font-weight: bold;
+    margin-bottom: 1rem;
+  }
+  
+  .terms-subheading {
+    font-size: 1.15vw;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    margin-top: 1rem;
+  }
+  
+  /* Lists */
+  .terms-list {
+    list-style-type: decimal;
+    padding-left: 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .terms-list li {
+    margin-bottom: 0.5rem;
+  }
+  
+  /* Text content */
+  .terms-text {
+    margin-bottom: 0.5rem;
+  }
+  
+  .terms-privacy-content p {
+    margin-bottom: 1rem;
+  }
+  
+  /* Responsive styles for mobile */
+  @media (max-width: 768px) {
+    .terms-popup-container {
+      width: 80%;
+      height: 80vh;
+      padding: 1.5rem;
+    }
+    
+    .terms-content {
+      font-size: 14px;
+    }
+    
+    .terms-heading {
+      font-size: 18px;
+    }
+    
+    .terms-subheading {
+      font-size: 16px;
+    }
+  }
+  
+  /* Additional pointer cursor for the links */
+  .Summary-container-bottom-highlighter {
+    cursor: pointer;
+  }
+
+@media (max-width: 1023px) and (orientation: portrait) {
+  .Summary-container {
+    width: 75vw;
+    max-width: none;
+    gap: 3vw;
+  }
+  .Summary-sub-container-1, .Summary-sub-container-2 {
+    max-width: none;
+    padding: 3vw;
+  }
+   .Summary-sub-container-1-header{
+      font-size: 2vw;
+      padding-bottom: 2.5vw;
+    }
+        .Summary-sub-container-1-content-card{
+      font-size: 2vw;
+    }
+    .Summary-sub-container-1-content-container {
+      gap: 2vw;
+    }
+    .Summary-sub-grand-total-icon {
+      height: 4vw;
+      width: 4vw;
+    }
+        .Summary-sub-container-1-content-card-person-icon {
+      height: 3vw;
+      width: 3vw;
+    }
+    .Summary-sub-coupon-code-section-icon {
+      height: 3vw;
+      width: 3vw;
+    }
+    .Summary-sub-coupon-code-section input {
+      font-size: 1.5vw;
+    }
+    .Summary-sub-coupon-code-section-arrow-icon {
+      height: 1.5vw;
+      width: 1.5vw;
+    }
+       .Summary-container-bottom-terms-and-condition-button-holder button {
+      font-size: 2vw;
+    }
+    .Summary-container-bottom-terms-and-condition-section{
+      font-size: 2vw;
+        align-items: center;
+        justify-content: center;
+        padding-top: 1vw;
+        padding-bottom: 1vw;
+        gap: 1vw;
+    }
+     .Summary-container-bottom-terms-and-condition-section input[type="checkbox"] {
+      height: 2vw;
+      width: 2vw;
+    }
+        /* .Summary-container-bottom-terms-and-condition-section input[type="checkbox"]:checked::after {
+      font-size: 1.4vw;
+      margin-left: 1.5px;
+      margin-top: -1px;
+      color: white;
+    } */
+    
+}
+
+  @media(max-width:480px){
+    .Summary-container-top {
+      width: 93vw;
+      padding: 1vw;
+      border-radius: 3vw;
+      padding-top: 2vw;
+      margin-bottom: 33.5vw;
+      /* padding-right: 2vw; */
+    }
+    .Summary-sub-container-1, .Summary-sub-container-2 {
+      max-width: none;
+      padding: 2vw 3vw;
+      gap: 4vw;
+    }
+    .Summary-sub-container-1-header{
+      font-size: 4vw;
+      /* line-height: 2; */
+      padding-bottom: 4vw;
+    }
+    .Summary-sub-container-1-content-card{
+      font-size: 4vw;
+    }
+    .Summary-sub-grand-total-icon {
+      height: 4vw;
+      width: 4vw;
+    }
+    .Summary-container-bottom{
+      width: 96vw;  
+      border-radius: 3vw;
+      position: fixed;
+      z-index: 1000;
+      background-color:rgb(255, 255, 255);
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+      bottom: 3vw;
+      padding-left: 2.5vw;
+      padding-right: 2.5vw;
+    }
+    .Summary-container-bottom-counts-container{
+      display: block;
+      font-size: 4vw;
+      padding-top: 1vw;
+    }
+    .Summary-sub-container-1-content-card-person-icon {
+      height: 6vw;
+      width: 6vw;
+    }
+    .Summary-sub-container-1-content-card-person-icons-card {
+      padding:1vw;
+      padding-right: 3vw;
+      border-radius: 5vw;
+      /* padding-right: 4vw; */
+    }
+    .Summary-container-bottom-terms-and-condition-section input[type="checkbox"] {
+      height: 4vw;
+      width: 4vw;
+      border-radius: 1vw;
+    }
+    /* .Summary-container-bottom-terms-and-condition-section input[type="checkbox"]:checked::after {
+      font-size: 3vw;
+      margin-left: 2px;
+      color: white;
+    } */
+    .Summary-container-bottom-terms-and-condition-section{
+      font-size: 3.5vw;
+        /* display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 2vw; */
+        padding: 2vw;
+    }
+    .Summary-sub-coupon-code-section {
+      padding: 2vw;
+      border-radius: 2vw;
+    }
+    .Summary-sub-coupon-code-section input {
+      font-size: 3vw;
+    }
+    .Summary-sub-coupon-code-section-icon {
+    height: 5vw;
+    width: 5vw;
+    }
+    .Summary-sub-coupon-code-section-arrow-icon {
+      height: 3vw;
+      width: 3vw;
+    }
+    .Summary-container-bottom-terms-and-condition-button-holder button {
+      font-size: 4vw;
+      border-radius: 2vw;
+      margin-bottom: 2vw;
+      padding-top: 2vw;
+      padding-bottom: 2vw;
+    }
+    .Summary-sub-container-1-content-container{
+      gap: 2vw;
+    }
+    .Summary-sub-container-grand-total-header-border-handler{
+      padding-top: 4vw;
+    }
+}

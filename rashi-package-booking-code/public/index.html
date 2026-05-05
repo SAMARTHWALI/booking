@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="%PUBLIC_URL%/icon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#000000" />
+    <meta
+  name="description"
+  content="Discover and book exclusive resort packages. Choose dates, customize options, and enjoy seamless booking with discounts and offers."
+/>
+    <link rel="apple-touch-icon" href="%PUBLIC_URL%/icon.png" />
+    <!--
+      manifest.json provides metadata used when your web app is installed on a
+      user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/
+    -->
+    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+    <!--
+      Notice the use of %PUBLIC_URL% in the tags above.
+      It will be replaced with the URL of the `public` folder during the build.
+      Only files inside the `public` folder can be referenced from the HTML.
+
+      Unlike "/favicon.ico" or "favicon.ico", "%PUBLIC_URL%/favicon.ico" will
+      work correctly both with client-side routing and a non-root public URL.
+      Learn how to configure a non-root public URL by running `npm run build`.
+    -->
+    <title>Rashi Eco Tourism - Day Out Booking</title>
+
+    <!-- Google tags (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-661365172"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-694875190"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){
+        dataLayer.push(arguments);
+        var mapping = {
+          'AW-661365172': 'Guhantara',
+          'AW-694875190': 'Shilhaandara'
+        };
+        var id = arguments[1];
+        var resort = mapping[id] || '';
+        console.log('Google Tag triggered' + (resort ? ' (' + resort + ')' : '') + ':', arguments);
+      }
+      gtag('js', new Date());
+
+      // Conditional config based on resort parameter
+      var params = new URLSearchParams(window.location.search);
+      var resortParam = params.get('resort') ? params.get('resort').toLowerCase() : '';
+
+      if (resortParam === 'guhantara') {
+        gtag('config', 'AW-661365172');
+        console.log('Google Tag config loaded for Guhantara (AW-661365172)');
+      } else {
+        // Default to Shilhaandara if specifically requested or if no parameter is present
+        gtag('config', 'AW-694875190');
+        console.log('Google Tag config loaded for Shilhaandara (AW-694875190)');
+      }
+    </script>
+
+    <script type="text/javascript">
+  (function (c, l, a, r, i, t, y) {
+    c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments) };
+    t = l.createElement(r); t.async = 1; t.src = "https://www.clarity.ms/tag/" + i;
+    y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
+  })(window, document, "clarity", "script", "rxqhlz0yoy");
+
+  // Read 'resort' parameter from URL
+  var resort = "shilhaandara"; // default
+
+// Try getting from sessionStorage first
+const storedResort = sessionStorage.getItem("resort_name");
+if (storedResort === "guhantara" || storedResort === "shilhaandara") {
+  resort = storedResort.toLowerCase(); // keep it lowercase for consistency
+} else {
+  // If not in sessionStorage, read from URL
+  var url = new URL(window.location.href);
+  if (url.searchParams.has("resort")) {
+    var param = url.searchParams.get("resort").toLowerCase();
+    if (param === "guhantara" || param === "shilhaandara") {
+      resort = param;
+    }
+  }
+}
+
+// At this point `resort` is either 'guhantara' or 'shilhaandara'
+console.log("Resort parameter:", resort);
+
+  window.clarity = window.clarity || function () { (window.clarity.q = window.clarity.q || []).push(arguments); };
+  window.clarity('set', 'resort_name', resort);
+  window.clarity('event', resort);
+
+    const campaignId = sessionStorage.getItem("campaignId");
+  if (campaignId) {
+    window.clarity('set', 'campaign_Id', campaignId);
+  }
+
+
+  var ccId = Date.now().toString(36) + Math.random().toString(36).substr(2);
+  window.clarity("identify", ccId, ccId + "_session", ccId + "_home_" + resort);
+
+ //  console.log("Clarity initialized with resort:", resort);
+</script>
+  </head>
+  <body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root"></div>
+    <!--
+      This HTML file is a template.
+      If you open it directly in the browser, you will see an empty page.
+
+      You can add webfonts, meta tags, or analytics to this file.
+      The build step will place the bundled scripts into the <body> tag.
+
+      To begin the development, run `npm start` or `yarn start`.
+      To create a production bundle, use `npm run build` or `yarn build`.
+    -->
+  </body>
+</html>

@@ -1,0 +1,281 @@
+.404-page-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  overflow: hidden;
+}
+
+.404-page-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 1200px;
+  width: 100%;
+  padding: 2rem;
+  z-index: 2;
+  position: relative;
+}
+
+.404-page-animation {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;
+  position: relative;
+}
+
+.404-page-gif {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+.404-page-fallback-animation {
+  width: 300px;
+  height: 300px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.404-page-floating-elements {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.404-page-element {
+  position: absolute;
+  border-radius: 50%;
+  opacity: 0.8;
+  animation: 404-page-float 6s ease-in-out infinite;
+}
+
+.404-page-element-1 {
+  width: 80px;
+  height: 80px;
+  background: linear-gradient(45deg, #D6A73A, #E8C574);
+  top: 20%;
+  left: 10%;
+  animation-delay: 0s;
+}
+
+.404-page-element-2 {
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(45deg, #B8941F, #D6A73A);
+  top: 60%;
+  right: 20%;
+  animation-delay: 2s;
+}
+
+.404-page-element-3 {
+  width: 100px;
+  height: 100px;
+  background: linear-gradient(45deg, #E8C574, #F2D899);
+  bottom: 30%;
+  left: 50%;
+  animation-delay: 4s;
+}
+
+.404-page-text-content {
+  flex: 1;
+  text-align: center;
+  max-width: 500px;
+  margin-left: 2rem;
+}
+
+.404-page-error-code {
+  font-size: 8rem;
+  font-weight: 700;
+  background: linear-gradient(45deg, #D6A73A, #B8941F);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin: 0;
+  line-height: 1;
+  text-shadow: 0 4px 8px rgba(214, 167, 58, 0.3);
+}
+
+.404-page-title {
+  font-size: 2.5rem;
+  font-weight: 600;
+  color: #2c3e50;
+  margin: 1rem 0;
+  line-height: 1.2;
+}
+
+.404-page-description {
+  font-size: 1.1rem;
+  color: #6c757d;
+  line-height: 1.6;
+  margin: 1.5rem 0;
+}
+
+.404-page-subdescription {
+  font-size: 1rem;
+  color: #D6A73A;
+  font-weight: 500;
+  margin: 1rem 0 2rem 0;
+}
+
+.404-page-home-button {
+  background: linear-gradient(45deg, #D6A73A, #B8941F);
+  color: white;
+  border: none;
+  padding: 1rem 2rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: 50px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(214, 167, 58, 0.3);
+  text-decoration: none;
+}
+
+.404-page-home-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(214, 167, 58, 0.4);
+  background: linear-gradient(45deg, #E8C574, #D6A73A);
+}
+
+.404-page-home-button:active {
+  transform: translateY(0);
+}
+
+.404-page-button-icon {
+  font-size: 1.2rem;
+}
+
+.404-page-background-decoration {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.404-page-wave {
+  position: absolute;
+  width: 200%;
+  height: 200px;
+  background: linear-gradient(45deg, rgba(214, 167, 58, 0.1), rgba(232, 197, 116, 0.1));
+  border-radius: 50%;
+  animation: 404-page-wave-animation 8s ease-in-out infinite;
+}
+
+.404-page-wave-1 {
+  top: -100px;
+  left: -50%;
+  animation-delay: 0s;
+}
+
+.404-page-wave-2 {
+  bottom: -100px;
+  right: -50%;
+  animation-delay: 4s;
+}
+
+/* Animations */
+@keyframes 404-page-float {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-20px) rotate(180deg);
+  }
+}
+
+@keyframes 404-page-wave-animation {
+  0%, 100% {
+    transform: rotate(0deg) scale(1);
+  }
+  50% {
+    transform: rotate(180deg) scale(1.1);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .404-page-content {
+    flex-direction: column;
+    text-align: center;
+    padding: 1rem;
+  }
+  
+  .404-page-animation {
+    margin-bottom: 2rem;
+    min-height: 250px;
+  }
+  
+  .404-page-fallback-animation {
+    width: 200px;
+    height: 200px;
+  }
+  
+  .404-page-element-1 {
+    width: 50px;
+    height: 50px;
+  }
+  
+  .404-page-element-2 {
+    width: 40px;
+    height: 40px;
+  }
+  
+  .404-page-element-3 {
+    width: 60px;
+    height: 60px;
+  }
+  
+  .404-page-text-content {
+    margin-left: 0;
+  }
+  
+  .404-page-error-code {
+    font-size: 5rem;
+  }
+  
+  .404-page-title {
+    font-size: 2rem;
+  }
+  
+  .404-page-description {
+    font-size: 1rem;
+  }
+  
+  .404-page-home-button {
+    padding: 0.8rem 1.5rem;
+    font-size: 1rem;
+  }
+}
+
+@media(max-width: 480px){
+  .404-page-error-code {
+    font-size: 4rem;
+  }
+  
+  .404-page-title {
+    font-size: 1.5rem;
+  }
+  
+  .404-page-description {
+    font-size: 0.9rem;
+  }
+  
+  .404-page-fallback-animation {
+    width: 150px;
+    height: 150px;
+  }
+}

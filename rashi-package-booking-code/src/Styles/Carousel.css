@@ -1,0 +1,251 @@
+.carousel-link {
+  text-decoration: none;     /* remove underline */
+  color: inherit;            /* keep text color same as parent */
+  display: block;            /* make the link behave like a block for the whole card */
+}
+
+.carousel-link:hover {
+  color: inherit;            /* prevent blue on hover */
+}
+
+.carousel-container{
+    display: none;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+    border-radius: 1vw;
+
+    padding: 2vw;
+
+    width: 23vw;
+}
+
+.carousel-header{
+    color: white;
+    margin-bottom: 1.4vw;
+    font-size: 1.65vw;
+}
+
+.carousel-items-holder{
+    max-height: 12vw;
+    overflow-y: scroll;
+    overflow-x: hidden;
+
+    padding-right: 0.1vw;
+
+    display: flex;
+
+    gap: 1vw;
+
+    flex-direction: column;
+
+    scroll-behavior: smooth;
+
+    /* hides default scrollbar in Firefox */
+    scrollbar-width: thin;
+    scrollbar-color: rgba(255, 255, 255, 0.5) transparent;
+}
+
+/* Chrome, Edge, Safari */
+.carousel-items-holder::-webkit-scrollbar {
+    width: 6px; /* very thin */
+}
+
+.carousel-items-holder::-webkit-scrollbar-track {
+    background: transparent; /* no background */
+}
+
+.carousel-items-holder::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.25); 
+    border-radius: 10px;
+    backdrop-filter: blur(4px); /* frosted look */
+    transition: background 0.3s ease;
+}
+
+.carousel-items-holder::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.45); /* brighten on hover */
+}
+
+.carousel-item{
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+
+    min-height: 5vw;
+    height: fit-content;
+    width: 100%;
+
+    background-color: white;
+
+    border-radius: 0.5vw;
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.carousel-item:hover {
+    transform: scale(1.03); /* Slight zoom */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2); /* Add shadow */
+    cursor: pointer;
+}
+
+.carousel-image{    
+    height: 5vw;
+    width: 5vw;
+    object-fit:cover;
+    border-radius: 0.5vw;
+}
+
+.carousel-text-holder{
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-evenly;
+    flex-direction: column;
+
+    height: 100%;
+    width: 80%;
+
+
+    padding: 0.2vw 1vw;
+    box-sizing: border-box;
+}
+
+.carousel-text-package-name{
+    font-weight: bolder;
+    font-size: 1.2vw;
+}
+
+.carousel-text-holder-bottom{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: row;
+    width: 100%;
+}
+
+.carousel-text-date{
+    font-size: 1.1vw;
+}
+
+.carousel-text-price{
+    font-size: 1.3vw;
+    font-weight: 600;
+    color: #D6A73A;
+}
+
+/* Enable snapping per item (desktop vertical) */
+.carousel-items-holder {
+  scroll-snap-type: y mandatory;
+}
+
+/* Each item should snap to the start */
+.carousel-item,
+.carousel-link {
+  scroll-snap-align: start;
+}
+
+@media(max-width: 1024px) and (orientation: portrait){
+    .carousel-container{
+        display: none;
+        width: 56vw;
+        padding: 4vw;
+        border-radius: 2vw;
+        height: 30vw;
+    }
+    .carousel-header{
+        font-size: 3.25vw;
+        margin-bottom: 2.25vw;
+text-shadow: 0 0 10px rgba(0, 0, 0, 0.8);
+    }
+    .carousel-items-holder{
+        gap: 1.25vw;
+    }
+    .carousel-item{
+        height: 10vw;
+        box-sizing: border-box;
+    }
+    .carousel-items-holder{
+        max-height: 31vw;
+    }
+    .carousel-image{
+        height: 10vw;
+        width: 13vw;
+        min-width: 13vw;
+        max-width: 13vw;
+    }
+    .carousel-text-package-name{
+        font-size: 2.5vw;
+    }
+    .carousel-text-date{
+        font-size: 2.2vw;
+    }
+    .carousel-text-price{
+        font-size: 2.5vw;
+    }
+    .carousel-text-holder{
+        padding: 0.75vw 2vw;
+    }
+}
+
+@media(max-width: 480px){
+    .carousel-container{
+        display: none;
+        width: 77vw;
+        padding: 3vw;
+        border-radius: 2.5vw;
+        height: 27vw;
+    }
+    .carousel-header{
+        font-size: 4.5vw;
+        margin-bottom: 2.25vw;
+    }
+    .carousel-items-holder{
+        gap: 1.75vw;
+    }
+    .carousel-item{
+        height: 17vw;
+        box-sizing: border-box;
+        border-radius: 2vw;
+        width: 77vw
+    }
+    .carousel-items-holder{
+        max-height: 32vw;
+        flex-direction: row;
+        overflow-x: scroll;
+    }
+    .carousel-image{
+        height: 17vw;
+        width: 17vw;
+        min-width: 17vw;
+        max-width: 17vw;
+
+        border-radius: 2vw;
+
+        object-fit: cover;
+
+        background-color: aqua;
+    }
+    .carousel-text-package-name{
+        font-size: 3.65vw;
+    }
+    .carousel-text-date{
+        font-size: 3.35vw;
+    }
+    .carousel-text-price{
+        font-size: 3.75vw;
+    }
+    .carousel-text-holder{
+        padding: 0.75vw 2vw;
+    }
+    .InitialPage-Carousel-Container{
+        margin-bottom: 15vw;
+    }
+}
+
+/* Mobile horizontal snapping */
+@media (max-width: 480px) {
+  .carousel-items-holder {
+    scroll-snap-type: x mandatory;
+  }
+}

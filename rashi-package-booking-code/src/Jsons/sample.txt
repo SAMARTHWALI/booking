@@ -1,0 +1,99 @@
+//api call to fetch the coupon details    
+      $request = array(
+        'call'=> 1414,
+        'date'=>'2025-05-18 10:51:18'
+    );
+
+
+    //api call to fetch the package details to display in see more section    
+     $request = array(
+        'call'=> 7452,
+        'pid'=>'40'
+    );
+
+    //API call to fetch the valid packages    
+    $request = array(
+        'call'=> 9743,
+        'resort'=>'shilhaandara',
+        'date'=>'2025-05-31'
+    );
+
+
+    //api call validate the coupon
+    $request = array(
+        'call'=> 1489,
+        'coupon'=>'NEWYEAR2025',
+        'date'=>'2025-05-30 10:51:18'
+    );
+
+    
+// // Booking details:
+// // - Booking ID: 44150
+// // - Resort Name: Shilhaandara
+// // - Total_headcount: 6
+// // - Booking Date: 2024-06-07
+// // - Booking Amount: 5964.25
+
+// // Customer details:
+// // name,resort_name,email,phone_number
+
+// // Summary:
+// // Package 1 (with breakfast):
+// //    - Adults: 3
+// //    - Kids: 1
+// // Package 2 :
+// //    - Adults: 1
+// //    - Kids: 2
+
+// {
+//     "bid": 44150,
+//     "campId": 0,
+//     "resort_name": 2,
+//     "booking_name": "uma sahankar",
+//     "booking_email": "reach2gshankar@gmail.com",
+//     "booking_phone": 9986008372,
+//     "booking_alt": 0,
+//     "package_code": 0,
+//     "package_headcount": "[{\"kids_bf_\": \"0\", \"kids_wbf_\": \"0\", \"adults_bf_\": \"0\", \"package_id\": 28, \"adults_wbf_\": \"1\"}, {\"kids_bf_\": \"0\", \"kids_wbf_\": \"0\", \"adults_bf_\": \"0\", \"package_id\": 29, \"adults_wbf_\": \"1\"}, {\"kids_bf_\": \"0\", \"kids_wbf_\": \"1\", \"adults_bf_\": \"0\", \"package_id\": 34, \"adults_wbf_\": \"1\"}]",
+//     "booking_taxes": "+288.00+369.00+77.50",
+//     "booking_amount": 5964.25,
+//     "booking_date": 1749407400,
+//     "booking_headcount": "3+1",
+//     "booking_timestamp": 1749282705,
+//     "activitiesyn": 0,
+//     "booking_comments": "PackageTax @ 18% ",
+//     "booking_status": 1,
+//     "created": 1749282705,
+//     "modified": 0,
+//     "booking_discount": 100,
+//     "checked_in": 0,
+//     "contacted": "na",
+//     "couponused": "",
+//     "adults_headcount": 3,
+//     "kids_headcount": 1,
+//     "transaction_time": 1749282792
+// }
+
+// "package_headcount" : [
+//   {
+//     kids_bf_: "0",
+//     kids_wbf_: "0",
+//     adults_bf_: "0",
+//     package_id: 28,
+//     adults_wbf_: "1",
+//   },
+//   {
+//     kids_bf_: "0",
+//     kids_wbf_: "0",
+//     adults_bf_: "0",
+//     package_id: 29,
+//     adults_wbf_: "1",
+//   },
+//   {
+//     kids_bf_: "0",
+//     kids_wbf_: "1",
+//     adults_bf_: "0",
+//     package_id: 34,
+//     adults_wbf_: "1",
+//   },
+// ];

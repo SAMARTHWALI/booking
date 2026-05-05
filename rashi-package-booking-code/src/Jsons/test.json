@@ -1,0 +1,45 @@
+{
+    "selected_packages": [
+        {
+            "pid": 28,
+            "package_name": "CARNIVAL PACKAGE (12 Activity coupons Package 11yrs and above ) Welcome drink , lunch, hi-tea & usage of basic facilities. 09:00 AM - 05:30 PM",
+            "package_heading": "CARNIVAL PACKAGE",
+            "package_discount": 2,
+            "package_tax": 18,
+            "package_food_tax": 18,
+            "breakfast_selected": true,
+            "adults_selected": 1,
+            "kids_selected": 0,
+            "price_breakdown": {
+                "per_adult": "1800 + ₹150",
+                "per_kid": "600 + ₹100",
+                "total_for_this_package": 1950
+            },
+            "breakfast_details": {
+                "adult_breakfast_price": 150,
+                "kid_breakfast_price": 100
+            }
+        },
+        {
+            "pid": 31,
+            "package_name": "CARNIVAL DINNER PACKAGE (8 Activity coupons Package 11yrs and above ) Welcome drink , hi-tea, Dinner & usage of basic facilities. 04:00 PM - 10:00 PM ",
+            "package_heading": "CARNIVAL DINNER PACKAGE ",
+            "package_discount": 0,
+            "package_tax": 18,
+            "package_food_tax": 18,
+            "breakfast_selected": false,
+            "adults_selected": 1,
+            "kids_selected": 0,
+            "price_breakdown": {
+                "per_adult": "1300",
+                "per_kid": "500",
+                "total_for_this_package": 1300
+            }
+        }
+    ],
+    "total_price": 3250,
+    "total_adults_selected": 2,
+    "total_kids_selected": 0,
+    "max_allowed_adults": 2,
+    "max_allowed_kids": 0
+}

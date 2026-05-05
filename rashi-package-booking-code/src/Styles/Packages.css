@@ -1,0 +1,577 @@
+.Packages-container{
+    width: 100%;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    gap: 0.5vw;
+}
+
+.Packages-container-header{
+    font-size: 1.35vw;
+    margin-bottom: 0.4vw;
+    font-weight: 500;
+}
+
+.Packages-container-which-holds-packages{
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+
+    gap: 1.25vw;
+
+    height: 100%;
+    max-height: 51vw;
+    overflow-y: scroll;
+}
+
+.Package-container-whole-package-container{
+    text-align: center;
+    background-color:#dfd2b4;
+    height: fit-content;
+    width: 100%;
+    border-radius: 1.15vw;
+}
+
+.Packages-container-which-holds-packages::-webkit-scrollbar {
+    display: none;
+}  
+
+.Packages-container-packages-holder{
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    width: 100%;
+    border-radius: 1vw;
+    min-height: 14vw;
+    min-width: 100%;
+    background-color: white;
+    overflow: hidden;
+}
+
+.Packages-container-packages-poster-holder{
+    height: 14vw;
+    width: 15vw;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.Packages-container-packages-poster{
+    box-sizing: border-box;
+    width: 100%;
+    height: 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.Packages-container-packages-content-holder{
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: column;
+    width: 100%;
+    height: 14vw;
+
+    padding: 1.5vw 1.5vw;
+}
+
+.Packages-container-packages-content-header{
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    flex-direction: row;
+    width: 100%;
+}
+
+.Package-container-holder-which-holds-all-activites{
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-direction: row;
+    flex-wrap: wrap;
+
+    max-width: 30vw;
+    min-height: 4vw;
+    max-height: 4vw;
+    overflow-y: scroll;
+
+    gap: 0.4vw;
+}
+
+/* Chrome, Edge */
+.Package-container-holder-which-holds-all-activites::-webkit-scrollbar {
+    display: none;
+}
+
+.Packages-container-packages-content-header-name-and-activities-holder{
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+    gap: 0.4vw;
+}
+
+.Packages-container-packages-content-header-activites-holder{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #F4F4F4;
+    width: fit-content;
+    gap: 0.45rem;
+    border-radius: 0.5vw;
+    padding: 0.25vw 0.6vw;
+}
+
+.Packages-container-packages-content-header-name-and-activites-header{
+    font-size: 1.175vw;
+    font-weight: 500;
+}
+
+.Packages-container-packages-content-header-activites-icons{
+    height: 1.25vw;
+    width: 1.25vw;
+}
+
+.Packages-container-packages-content-header-activites-name{
+    font-size: 0.9vw;
+}
+
+.Packages-container-packages-content-counter-holder-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+    gap: 0.5vw;
+}
+
+.Packages-container-packages-content-header-count-holder{
+    box-sizing: border-box;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    flex-direction: row;
+
+    background-color: #FFF6E2;
+    border: 0.1px solid #e4cd9b;
+
+    padding: 0.5vw 1vw;
+    border-radius: 0.75vw;
+
+    font-size: 0.87vw;
+
+    width: 100%;
+    gap: 1vw;
+}
+
+.Packages-container-packages-content-header-count-holder-counter-minus{
+    box-sizing: border-box;
+    background-color: white;
+    border: 1px solid #E7E5E5;
+    border-radius: 0.5vw;
+    padding: 0.2vw 0.4vw;
+    cursor: pointer;
+}
+.Packages-container-packages-content-header-count-holder-counter-plus{
+    box-sizing: border-box;
+    background-color: #D6A73A;
+    color: white;
+    border-radius: 0.5vw;
+    padding: 0.2vw 0.4vw;
+    cursor: pointer;
+}
+
+.Packages-container-packages-content-bottom{
+    width: 100%;
+
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    flex-direction: row;
+}
+
+.Package-container-pacakges-content-bottom-price-container{
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.Package-container-pacakges-content-bottom-price{
+    box-sizing: border-box;
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.2vw;
+}
+
+.Package-container-pacakges-content-bottom-price-value{
+    color: #D6A73A;
+    font-weight: 600;
+    font-size: 1.2vw;
+}
+
+.Package-container-pacakges-content-bottom-price-type{
+    color: #A3A3A3;
+    font-size: 0.7vw;
+}
+
+.Package-container-pacakges-content-bottom-breakfast-and-time-container{
+    box-sizing: border-box;
+    display: flex;
+    align-items: flex-end;
+    flex-direction: column;
+    gap: 0.8vw;
+    font-size: 0.9vw;
+
+    width: 35%;
+    /* max-width: 37%; */
+}
+
+.Package-container-pacakges-content-bottom-time-icon{
+    height: 1.1vw;
+    width: 1.1vw;
+}
+
+.Package-container-pacakges-content-bottom-breakfast-container,
+.Package-container-pacakges-content-bottom-time{
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+
+    width: 100%;
+}
+
+.Package-container-pacakges-content-bottom-time{
+    color: #A3A3A3;
+    font-size: 0.95vw;
+    /* display: none; */
+}
+
+.Package-container-pacakges-content-bottom-breakfast-container-gradient{
+    border-radius: 0.75vw;
+    background-image: linear-gradient(to right, #D6A73A, white);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-position: top left;
+}
+
+.Package-container-pacakges-content-bottom-breakfast-container {
+    margin: 0.15vw;
+    padding-left: 0.5vw;
+    padding-top: 0.25vw;
+    padding-bottom: 0.25vw;
+    border-radius: 0.55vw;
+    background-color: white;
+}
+
+.Package-container-pacakges-content-bottom-breakfast-container input[type="checkbox"] {  
+    width: 0.9vw;
+    height: 0.9vw;
+    border: 1px solid #ccc;
+    border-radius: 0.2vw;
+    background-color: #fff;
+    cursor: pointer;
+    accent-color: #d4a437;
+    position: relative;
+  }
+  
+  /* When checked */
+  /* .Package-container-pacakges-content-bottom-breakfast-container input[type="checkbox"]:checked {
+    background-color: #D6A73A;
+  }
+  
+  .Package-container-pacakges-content-bottom-breakfast-container input[type="checkbox"]:checked::after {
+    content: '✔';
+    color: white;
+    font-size: 0.7vw;
+    position: absolute;
+    top: -0.1vw;
+    left: 0.12vw;
+  } */
+
+  .Package-container-read-more{
+    padding-top: 0.35vw;
+    padding-bottom: 0.35vw;
+    cursor: pointer;
+    font-size: 1vw;
+    font-weight: 500;
+    color: #5a4221;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    transition: 0.4s;
+  }
+
+.Package-container-read-more:hover{
+    color: #b27b2e;
+    cursor: pointer;
+    transition: 0.4s;
+}
+.Package-kids-margin {
+  margin-bottom: 0.5vw;
+}
+.Package-container-pacakges-content-bottom-time-Phone{
+    display: none;
+}
+.Package-container-pacakges-content-bottom-breakfast-and-time-container {
+  margin-bottom: 0.5vw;
+}
+
+
+@media (max-width: 1025px) and (orientation: portrait) {
+    .Packages-container-header {
+        font-size: 2.5vw;
+    }
+    .Packages-container-packages-content-header-name-and-activites-header{
+    font-size: 2vw;
+    width: 40vw;
+    text-align: left;
+    }
+    .Packages-container-packages-content-holder {
+        height: 20vw;
+        justify-content: space-around;
+        gap: 1vw;
+    }
+    .Packages-container-packages-poster-holder {
+        height: 20vw;
+        width: 25vw;
+    }
+        .Packages-container-which-holds-packages{
+            overflow-y: hidden;
+            max-height: inherit;
+        }
+    .Packages-container-packages-content-header-activites-name {
+        font-size: 1vw;
+    }
+    .Package-container-holder-which-holds-all-activites {
+        max-width: 40vw;
+    }
+    .Packages-container-packages-content-header-count-holder{
+        font-size: 1.5vw;
+    }
+    .Package-container-pacakges-content-bottom-price-value {
+        font-size: 2vw;
+    }
+    .Package-container-pacakges-content-bottom-price-type {
+        font-size: 1.5vw;
+    }
+    .Package-container-pacakges-content-bottom-breakfast-container {
+        font-size: 1.5vw;
+        width: 16vw;
+    }
+    .Package-container-pacakges-content-bottom-breakfast-container input[type="checkbox"] {
+        width: 1.2vw;
+        height: 1.2vw;
+        margin-left: 0.5vw;
+        align-self: center;
+        justify-content: center;
+    }
+    /* .Package-container-pacakges-content-bottom-breakfast-container input[type="checkbox"]:checked::after {
+        font-size: 1.5vw;
+        top: -0.1vw;
+        left: 0.5vw;
+    } */
+    .Packages-container-packages-content-bottom {
+        align-items:flex-start;
+    }
+    .Package-container-pacakges-content-bottom-time{
+        font-size: 1.5vw;
+        width: 17.1vw;
+
+    }
+    .Package-container-pacakges-content-bottom-time-icon {
+        height: 2vw;
+        width: 2vw;
+    }
+    .Package-container-read-more {
+        font-size: 1.5vw;
+    }
+}
+
+
+
+@media(max-width:480px){
+    .Package-container-pacakges-content-bottom-breakfast-and-time-container-mgbtm{
+        margin-bottom: -6.5vw;
+    }
+    .PackageDescription-package-button.highlighted{
+    border-radius: 50px;
+    padding-left: 2vw;
+    padding-right: 2vw;
+  }
+  .PackageDescription-package-button.selected{
+    padding-left: 2vw;
+    padding-right: 2vw;
+  }
+    .Package-container-pacakges-content-bottom-breakfast-and-time-container-normal{
+        margin-bottom: 0.5vw;
+    }
+     .Package-kids-zero {
+    margin-bottom: -6.5vw !important;
+  } 
+    .Packages-container{
+        gap: 2vw;
+        margin-top: 2vw;
+    }
+    .Packages-container-which-holds-packages{
+            overflow-y: hidden;
+            max-height: inherit;
+            gap: 3vw;
+    }
+    .Packages-container-header{
+        font-size: 5vw;
+    }
+    .Packages-container-packages-holder{
+        flex-direction: column;
+        border-radius: 3vw;
+    }
+    .Package-container-whole-package-container {
+        border-radius: 3vw;
+    }
+    .Packages-container-packages-poster-holder{
+        height: 55vw;
+        width: 100%;
+    }
+    .Packages-container-packages-poster {
+        object-fit: cover;
+        border-radius: 3vw;
+    }
+    .Packages-container-packages-content-header-name-and-activites-header{
+        font-size: 4vw;
+        width: 100%;
+        text-align: left;
+    }
+    .Packages-container-packages-content-header-activites-name{
+        font-size: 2.7vw;
+    }
+    .Packages-container-packages-content-header-name-and-activities-holder{
+        gap: 2.5vw;
+    }
+    .Package-container-holder-which-holds-all-activites{
+        /* width: 90vw; */
+        max-width: none;
+        min-height: none;
+        max-height: none;
+        gap: 1.5vw;
+    }
+    .Packages-container-packages-content-holder{
+        min-height: 45vw;
+        height: fit-content;
+        position: relative;
+        padding: 2vw 3vw;
+    }
+    .Packages-container-packages-content-counter-holder-container{
+        position: absolute;
+        bottom: 1vw;
+        right: 4vw;
+    }
+    .Package-container-pacakges-content-bottom-breakfast-and-time-container{
+        align-items: flex-end;
+        justify-content: end;
+        position: absolute;
+        right: 4vw;
+        bottom: 17.25vw;
+        width: fit-content;
+        flex-direction: row-reverse;
+        gap: 1vw;
+        gap: 25vw;
+    }
+    .Package-container-pacakges-content-bottom-time {
+        font-size: 3vw;
+        width: 35vw;
+        /* position: relative;
+        top: -2vw; */
+        /* display: flex;
+        align-items: center;
+        justify-content: flex-end; */
+    }
+    .Package-container-pacakges-content-bottom-time-icon {
+        height: 3vw;
+        width: 3vw;
+    }
+    .Package-container-pacakges-content-bottom-breakfast-container {
+        font-size: 3vw;
+        border-radius: 3vw;
+        width: 40vw;
+        /* max-width: 40vw; */
+    }
+    .Package-container-pacakges-content-bottom-price-type {
+        font-size: 3vw;
+    }
+    .Package-container-pacakges-content-bottom-breakfast-container input[type="checkbox"] {
+        width: 2.5vw;
+        height: 2.5vw;
+        margin-left: 1vw;
+        align-self: center;
+        justify-content: center;
+    }
+    /* .Package-container-pacakges-content-bottom-breakfast-container input[type="checkbox"]:checked::after {
+        font-size: 1.5vw;
+        top: -0.1vw;
+        left: 0.5vw;
+    } */
+    .Package-container-pacakges-content-bottom-price-value {
+        font-size: 4vw;
+    }
+    .Packages-container-packages-content-header-count-holder {
+        font-size: 3vw;
+        padding: 0.5vw 2.5vw;
+        border-radius: 1.5vw;
+        margin-bottom: 1vw;
+        /* width: 35vw; */
+    }
+    .Packages-container-packages-content-header-count-holder-counter{
+        width: 15vw;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    .Packages-container-packages-content-header-count-holder-counter-plus {
+        padding: 0.2vw 1.5vw;
+        border-radius: 1vw;
+    }
+    .Packages-container-packages-content-header-count-holder-counter-minus {
+        padding: 0.1vw 1.5vw;
+        border-radius: 1vw;
+    }
+    .Package-container-read-more {
+        font-size: 3.5vw;
+        padding-top: 1.5vw;
+        padding-bottom: 1.5vw;
+    }
+    .Packages-container-packages-content-header-activites-icons {
+        height: 3.5vw;
+        width: 3.5vw;
+    }
+    .Package-container-pacakges-content-bottom-breakfast-container-gradient {
+        border-radius: 3vw;
+        width: 32vw;
+        /* width: 40vw; */
+        padding: 0.2vw;
+    }
+    .Packages-container-packages-content-header-activites-holder {
+        border-radius: 3vw;
+        padding-left: 1.5vw;
+        padding-right: 1.5vw;
+    }
+    .Package-container-pacakges-content-bottom-time-laptop{
+        display: none;
+    }
+    .Package-container-pacakges-content-bottom-time-Phone{
+        display: flex;
+    }
+      .kids-zero {
+    margin-bottom: -6.5vw;
+  }
+  .kids-not-zero {
+    margin-bottom: 0.5vw;
+  }
+}

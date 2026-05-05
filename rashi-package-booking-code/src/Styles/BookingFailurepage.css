@@ -1,0 +1,109 @@
+.BookingFailure-Container{
+  border-radius: 1vw;
+  /* box-shadow: 0 0.4vw 2vw rgba(0, 0, 0, 0.1); */
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  z-index: 999;
+  position: relative;
+  /* Start with invisible and scaled down */
+  opacity: 0;
+  transform: scale(0.95);
+
+  /* Animation to fade in and scale to normal */
+  animation: fadeInScale 0.6s ease forwards;
+}
+
+/* Keyframes for fade-in and scale-up */
+@keyframes fadeInScale {
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+.BookingFailure-Container-h1{
+    color: #D6A73A;
+    font-size: 1.5vw;
+    margin-bottom: 1.5vw;
+}
+.BookingFailure-Container-p{
+    font-size: 1vw;
+    color: #253058;
+    font-weight: 400;
+    margin-bottom: 5vw;
+}
+.BookingFailure-Container-img{
+    height: 8vw;
+}
+
+.BookingFailure-Container-btn{
+        background-color: #D6A73A;
+    height: 2.5vw;
+    z-index: 999;
+    border: none;
+    margin-top: 3vw;
+    /* position: absolute; */
+    /* bottom: 5vw; */
+    width: 17vw;
+    font-weight: 500;
+    font-size: 0.8vw;
+    color: white;
+    border-radius: 0.5vw;
+     transition: all 0.3s ease;
+}
+
+.BookingFailure-Container-btn:hover {
+    background-color: #c8942e; /* Slightly darker shade */
+    transform: translateY(-0.2vw) scale(1.00); /* Lift and scale */
+    box-shadow: 0 0.5vw 1vw rgba(0, 0, 0, 0.1); /* Soft shadow */
+}
+
+
+@media (max-width: 1025px) and (orientation: portrait) {
+      .BookingFailure-Container-h1{
+        font-size: 4vw;
+        margin-bottom: 3vw;
+      }
+      .BookingFailure-Container-p{
+        font-size: 3vw;
+        margin-bottom: 5vw;
+      }
+     .BookingFailure-Container-img{
+        height: 12vw;
+        margin-bottom: 3vw;
+      }
+      .BookingFailure-Container-btn {
+          width: 35vw;
+          height: 5vw;
+          font-size: 3vw;
+      }
+}
+@media (max-width: 480px) {
+      .BookingFailure-Container-h1{
+        font-size: 5vw;
+    margin-bottom: 5vw;
+
+      }
+      .BookingFailure-Container-p{
+        font-size: 4vw;
+    margin-bottom: 5vw;
+  }
+  .BookingFailure-Container-img{
+    height: 15vw;
+    margin-bottom: 5vw;
+      }
+      .BookingFailure-Container-btn {
+             font-size: 3.5vw;
+            width: 55vw;
+            height: 8vw;
+            /* bottom: 5vw; */
+            border-radius: 2vw;
+      }
+      .BookingFailure-Container{
+        border-radius: 3vw;
+      }
+}

@@ -1,0 +1,74 @@
+.Holder-subcontainer-2{
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: row;
+
+    padding-left: 3vw;
+    padding-right: 3vw;
+
+    gap: 1vw;
+
+    margin-top: 5.65vw;
+    margin-bottom: 5vw;
+}
+
+.Holder-sub-of-subcontainer-1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 1vw;
+    width: 56vw;
+}
+
+.Holder-sub-of-subcontainer-2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 1vw;
+    
+    width: 23.84vw;
+}
+
+@media (max-width: 1024px) and (orientation: portrait) {
+    .Holder-subcontainer-2{
+        flex-direction: column;
+        gap: 3vw;
+    }
+    .Holder-sub-of-subcontainer-1{
+        width: 75vw;
+    }
+    .Holder-sub-of-subcontainer-2{
+        width: 95vw;
+        gap: 3vw;
+    }
+    .Holder-subcontainer-2{
+        /* margin-top: 75vw; */
+        padding-left: 0;
+        padding-right: 0;
+        align-items: center;
+        gap: 1vw;
+    }
+}
+@media(max-width:480px){
+    .Holder-subcontainer-2{
+        flex-direction: column;
+        gap: 3vw;
+    }
+    .Holder-sub-of-subcontainer-1{
+        width: 95vw;
+        gap: 3vw;
+    }
+    .Holder-sub-of-subcontainer-2{
+        width: 95vw;
+        gap: 3vw;
+    }
+    .Holder-subcontainer-2{
+        margin-top: 75vw;
+        padding-left: 0;
+        padding-right: 0;
+        align-items: center;
+    }
+}

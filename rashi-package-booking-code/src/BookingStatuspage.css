@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+.BookingStatus-container {
+  width: 100vw;
+  height: 100vh;
+  font-family: 'Poppins', sans-serif;
+  position: relative;
+  background-color: #fefefe;
+  /* z-index: 999; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.BookingStatus-image {
+  width: 30vw;
+  position: absolute;
+  z-index: 0;
+  opacity: 0.8;
+}
+
+.BookingStatus-image-top-left {
+  top: 0;
+  left: 0;
+}
+
+.BookingStatus-image-bottom-right {
+  bottom: 0;
+  right: 0;
+}
+.center-model{
+    background-color: white;
+  border-radius: 1vw;
+  box-shadow: 0 0.4vw 2vw rgba(0, 0, 0, 0.1);
+  width: 85vw;
+  height: 80vh;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  /* padding: 2vw; */
+  text-align: center;
+  /* z-index: 999; */
+}

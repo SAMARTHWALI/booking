@@ -1,0 +1,402 @@
+/* BookingConformationpage.css */
+.BookingConformationpage-Container {
+  border-radius: 1vw;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  z-index: 999;
+  position: relative;
+
+  /* Start with invisible and scaled down */
+  opacity: 0;
+  transform: scale(0.95);
+
+  /* Animation to fade in and scale to normal */
+  animation: fadeInScale 0.6s ease forwards;
+}
+
+/* Keyframes for fade-in and scale-up */
+@keyframes fadeInScale {
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.BookingConformationpage-Container-conformation-logo-outer {
+    position: absolute;
+    top: -3.5vw;
+    height: 7vw;
+    width: 7vw;
+background-color: rgba(229, 229, 229, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%; 
+}
+.BookingConformationpage-Container-conformation-logo-inner{
+    height: 6vw;
+    width: 6vw;
+    background-color: #D6A73A;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+
+.Tick-logo{
+    height: 3vw;
+}
+.BookingConformationpage-Container-h1{
+    color: #D6A73A;
+    font-size: 1.5vw;
+    margin-bottom: 1vw;
+
+}
+.BookingConformationpage-Container-Infobox{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.BookingConformationpage-Container-Infobox-box1{
+    height: 0.5vw;
+    width: 7vw;
+    background-color: #D6A73A;
+    border-top-left-radius: 0.3vw;
+    border-top-right-radius: 0.3vw;
+}
+.BookingConformationpage-Container-Infobox-box2{
+    height: 25vw;
+    width: 25vw;
+    background-color: #F1D595;
+    border-radius: 1vw;
+    position: relative;
+}
+.BookingConformationpage-Container-Infobox-box2-circle-l{
+    position: absolute;
+    height: 3.5vw;
+    width: 3.5vw;
+    border-radius: 50%;
+    background-color: white;
+    left: -1.75vw;
+    top: 16vw;
+}
+.BookingConformationpage-Container-Infobox-box2-circle-r{
+        position: absolute;
+    height: 3.5vw;
+    width: 3.5vw;
+    border-radius: 50%;
+    background-color: white;
+    right: -1.75vw;
+    top: 16vw;
+}
+.BookingConformationpage-Container-Infobox-box2-bottom-circles-conteiner{
+    position: absolute;
+    bottom: -1.3vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    gap: 0.7vw;
+}
+.box2-bottom-circles-conteiner-circle{
+    height: 2vw;
+    width: 2vw;
+    background-color: white;
+    border-radius: 50%;
+}
+.BookingConformationpage-Container-Infobox-Line{
+    position: absolute;
+    top: 16.5vw;
+}
+.Line-img{
+    width: 85%;
+}
+.BookingConformationpage-Container-Infobox-details-box{
+    display: flex;
+}
+.BookingConformationpage-Container-Infobox-details-box-desc{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-direction: column;
+    height: 100%;
+    flex: 1;
+    gap: 0.7vw;
+}
+.BookingConformationpage-Container-Infobox-details-box-desc-p{
+    margin-left: 1.5vw;
+    font-size: 1vw;
+    color: #253058;
+    font-weight: 400;
+}
+.BookingConformationpage-Container-Infobox-details-box-details{  
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-direction: column;
+    height: 100%;
+    flex: 1;
+    gap: 0.7vw;
+}
+.BookingConformationpage-Container-Infobox-details-box-details-p{
+    /* margin-left: 1vw; */
+    font-size: 1vw;
+    color: #253058;
+    font-weight: 500;
+}
+.BookingConformationpage-Container-Infobox-Contentsplacer{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.BookingConformationpage-Container-Infobox-h1{
+    font-family: 'Poppins';
+    font-weight: 600;
+    font-size: 1.4vw;
+    margin-top: 1vw;
+    margin-bottom: 1vw;
+    color: #253058;
+}
+.BookingConformationpage-Container-Infobox-details-box{
+    background-color: #FFE6AB;
+    height: 11.5vw;
+    width:23vw;
+    border-radius: 0.5vw;
+}
+
+.BookingConformationpage-Container-Infobox-Billsection{
+    position: absolute;
+    bottom: 0;
+    height: 8vw;
+    width: 100%;
+    /* background-color: #FFE6AB; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8vw;
+    /* padding: 1vw; */
+}
+.BookingConformationpage-Container-Infobox-Billsection-totalamt{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+.BookingConformationpage-Container-Infobox-Billsection-totalamt-h1{
+    color: #253058;
+    font-weight: 200;
+    font-size: 1.1vw;
+}
+.BookingConformationpage-Container-Infobox-Billsection-totalamt-h2{
+    color: #253058;
+    font-weight: 600;
+    font-size: 1.7vw;
+}
+.Summary-img{
+    height: 3.5vw;
+}
+.BookingConformationpage-Container-btn{
+    background-color: #D6A73A;
+    height: 2.5vw;
+    z-index: 999;
+    border: none;
+    margin-top: 1vw;
+    /* position: absolute; */
+    /* bottom: 1.5vw; */
+    width: 17vw;
+    font-weight: 500;
+    font-size: 0.8vw;
+    color: white;
+    border-radius: 0.5vw;
+     transition: all 0.3s ease;
+}
+
+.BookingConformationpage-Container-btn:hover{    
+    background-color: #c8942e; /* Slightly darker shade */
+    transform: translateY(-0.2vw) scale(1.00); /* Lift and scale */
+    box-shadow: 0 0.5vw 1vw rgba(0, 0, 0, 0.1); /* Soft shadow */
+}
+
+  @media (max-width: 1025px) and (orientation: portrait) {
+        .BookingConformationpage-Container-conformation-logo-outer {
+        height: 10vw;
+        width: 10vw;
+        }
+        .BookingConformationpage-Container-conformation-logo-inner {
+        height: 9vw;
+        width: 9vw;
+        }
+        .Tick-logo{
+            height: 5vw;
+        }
+        .BookingConformationpage-Container-h1 {
+            font-size: 4vw;
+        }
+        .BookingConformationpage-Container-Infobox-box2 {
+            height: 45vw;
+            width: 45vw;
+        }
+        .BookingConformationpage-Container-Infobox-h1{
+            font-size: 3vw;
+        }
+        .BookingConformationpage-Container-Infobox-details-box {
+            background-color: #FFE6AB;
+            height: 21.5vw;
+            width: 40vw;
+        }
+        .BookingConformationpage-Container-Infobox-box2-circle-l{
+            left: -3.75vw;
+            top: 28vw;
+            height: 7.5vw;
+            width: 7.5vw;
+        }
+        .BookingConformationpage-Container-Infobox-box2-circle-r{
+            right: -3.75vw;
+            top: 28vw;
+            height: 7.5vw;
+            width: 7.5vw;
+        }
+        .BookingConformationpage-Container-Infobox-Line{
+            top: 30vw;
+        }
+        .BookingConformationpage-Container-Infobox-details-box-desc-p {
+            font-size: 2vw;
+        }
+        .BookingConformationpage-Container-Infobox-details-box-details-p {
+            font-size: 2vw;
+        }
+        .BookingConformationpage-Container-Infobox-Billsection-totalamt-h1{
+            font-size: 3vw;
+        }
+        .BookingConformationpage-Container-Infobox-Billsection-totalamt-h2{
+            font-size: 2.5vw;
+        }
+        .Summary-img {
+            height: 6vw;
+        }
+        .BookingConformationpage-Container-Infobox-Billsection{
+            bottom: 2vw;
+        }
+        .BookingConformationpage-Container-btn {
+            font-size: 2vw;
+            width: 35vw;
+            height: 5vw;
+            margin-top: 10vw;
+        }
+        .BookingConformationpage-Container-Infobox-box1 {
+            height: 0.7vw;
+            width: 15vw;
+        }
+        .box2-bottom-circles-conteiner-circle {
+            height:4vw;
+            width:4vw;
+        }
+        .BookingConformationpage-Container-Infobox-box2-bottom-circles-conteiner{
+            bottom: -2.6vw;
+        }
+        .BookingStatus-image {
+            width: 60vw;
+        }
+    }
+    @media (max-width: 500px){
+        .center-model {
+            width: 90vw;
+            border-radius: 3vw;
+        }
+        .BookingConformationpage-Container-conformation-logo-outer {
+            height: 25vw;
+            width: 25vw;
+            top: -11vw;
+        }
+        .BookingConformationpage-Container-conformation-logo-inner {
+            height: 22vw;
+            width: 22vw;
+        }
+        .Tick-logo{
+            height: 10vw;
+        }
+        .BookingConformationpage-Container-h1 {
+            font-size: 5vw;
+            margin-bottom: 10vw;
+        }
+        .BookingConformationpage-Container-Infobox-box2 {
+            height: 77vw;
+            width: 75vw;
+            border-radius: 2vw;
+        }
+        .BookingConformationpage-Container-Infobox-h1{
+            font-size: 4vw;
+        }
+        .BookingConformationpage-Container-Infobox-details-box {
+            background-color: #FFE6AB;
+            height: 35vw;
+            width: 70vw;
+        }
+        .BookingConformationpage-Container-Infobox-box2-circle-l{
+            left: -7.5vw;
+            top: 47vw;
+            height: 15vw;
+            width: 15vw;
+        }
+        .BookingConformationpage-Container-Infobox-box2-circle-r{
+            right: -7.5vw;
+            top: 47vw;
+            height: 15vw;
+            width: 15vw;
+        }
+        .BookingConformationpage-Container-Infobox-Line{
+            top: 51vw;
+        }
+        .BookingConformationpage-Container-Infobox-details-box{
+            border-radius: 2vw;
+        }
+        .BookingConformationpage-Container-Infobox-details-box-desc-p {
+            font-size: 3.5vw;
+        }
+        .BookingConformationpage-Container-Infobox-details-box-details-p {
+            font-size: 3.5vw;
+        }
+        .BookingConformationpage-Container-Infobox-Billsection-totalamt-h1{
+            font-size: 5vw;
+        }
+        .BookingConformationpage-Container-Infobox-Billsection-totalamt-h2{
+            font-size: 4.5vw;
+        }
+        .Summary-img {
+            height: 11vw;
+        }
+        .BookingConformationpage-Container-Infobox-Billsection{
+            bottom: 6vw;
+        }
+        .BookingConformationpage-Container-btn {
+            font-size: 3.5vw;
+            width: 55vw;
+            height: 8vw;
+            bottom: 20vw;
+            border-radius: 2vw;
+        }
+        .BookingConformationpage-Container-Infobox-box1 {
+            height: 1.5vw;
+            width: 35vw;
+            border-top-left-radius: 0.7vw;
+            border-top-right-radius: 0.7vw;
+        }
+        .box2-bottom-circles-conteiner-circle {
+            height:7vw;
+            width:7vw;
+        }
+        .BookingConformationpage-Container-Infobox-box2-bottom-circles-conteiner{
+            bottom: -4.6vw;
+        }
+        .BookingStatus-image {
+            width: 80vw;
+        }
+    }

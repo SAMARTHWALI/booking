@@ -1,0 +1,193 @@
+.DateComponent-outer-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-size: cover;        /* Makes image cover the container */
+    background-position: center;   /* Centers the image */
+    background-repeat: no-repeat;  /* Prevents image from repeating */
+
+    padding: 3vw 2vw;
+    padding-top: 20vw;
+}
+
+.DateComponent-container{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-between;
+
+    width: 78%;
+
+    padding:2vw 3vw;
+    border-radius: 1.5vw;
+    background-color: white;
+
+    margin-bottom: -6.85vw;
+}
+
+.DateComponent-each-box-holder{
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+    gap: 1.2vw;
+}
+
+.DateComponent-each-box-title{
+    font-size: 1.125vw;
+    font-weight: 600;
+    background-color: white;
+}
+
+.DateComponent-each-box-icon{
+    height: 1.5vw;
+    width: 1.5vw;
+    background-color: white;
+}
+
+.DateComponent-each-box-select-holder select {
+    padding-right: 0.5vw; 
+    outline: none;
+    border: none;
+}
+
+.DateComponent-each-box-holder{
+    background-color: white;
+}
+
+.DateComponent-counter-holder-box{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5vw;
+    background-color: white;
+}
+
+.DateComponent-venue-holder,
+.DateComponent-date-holder,
+.DateComponent-adult-holder,
+.DateComponent-kid-holder{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    gap: 0.75vw;
+
+    padding: 0.75vw 1.7vw;
+    border-radius: 2vw;
+    border: 0.1px solid rgb(168, 164, 164);
+    background-color: white;
+}
+
+.DateComponent-each-box-select-holder select,
+.DateComponent-date-text,
+.DateComponent-counter-holder-box,
+.DateComponent-counter-holder-box button{
+    font-size: 1.1vw;
+    color: rgb(156, 149, 149);
+    background-color: transparent;
+    background-color: white;
+}
+
+.DateComponent-date-text{
+    color: black;
+}
+
+.DateComponent-counter-holder-box button{
+    background-color: transparent;
+    border: none;
+    color: black;
+    font-weight: 600;
+    cursor: pointer;
+    background-color: white;
+}
+
+.DateComponent-venue-holder{
+    background-color: #D6A73A;
+}
+
+.DateComponent-venue-holder select{
+    color: black;
+    background-color: #D6A73A;
+}
+
+.DateComponent-each-box-select-holder{
+    font-size: 1.1vw;
+    background-color: #D6A73A;
+}
+
+.DateComponent-date-text{
+    cursor: pointer;
+}
+
+@media (max-width: 1025px) and (orientation: portrait) {
+    .DateComponent-container {
+        width: 70vw;
+    }
+    .DateComponent-each-box-icon {
+        height: 2vw;
+        width: 2vw;
+    }
+
+    .DateComponent-each-box-select-holder,.DateComponent-each-box-select-holder select, .DateComponent-date-text, .DateComponent-counter-holder-box, .DateComponent-counter-holder-box button {
+        font-size: 1.5vw;
+        padding: 0.2vw 1.5vw;
+    }
+    .DateComponent-each-box-title {
+        font-size: 1.3vw;
+    }
+    
+}
+
+@media(max-width:480px){
+    .DateComponent-outer-container{
+        padding-top: 0vw;
+        background-size: 230%;
+        margin-bottom: -30vw;  
+    }
+    .DateComponent-container{
+        position: relative;
+        top: 25vw;
+        flex-direction: column;
+        width: 95%;
+        padding-top: 5%;
+        padding-left: 2vw;
+        padding-bottom: 8%;
+        margin-bottom: -20vw;
+        border-radius: 3vw;
+        margin-top: 19vw;
+    }
+    .DateComponent-each-box-holder{
+        width: 90%;
+        margin-left: -10px;
+        gap: 2vw;
+    }
+    .DateComponent-venue-holder{
+        width: 100%;
+    }
+    .DateComponent-venue-holder, .DateComponent-date-holder, .DateComponent-adult-holder, .DateComponent-kid-holder {
+        width: 95%;
+        height:10vw;
+        font-size: 4vw;
+        justify-content: flex-start;
+        border-radius: 50px;
+        gap: 2vw;
+        padding-left: 4vw;
+    }
+        .DateComponent-each-box-select-holder,.DateComponent-each-box-select-holder select, .DateComponent-date-text, .DateComponent-counter-holder-box, .DateComponent-counter-holder-box button {
+        font-size: 4vw;
+    }
+    .DateComponent-each-box-title{
+        font-size: 4vw;
+        margin-top: 2vw;
+    }
+    .DateComponent-each-box-icon{
+        height: 5vw;
+        width: 5vw;
+    }
+    .for-hiding-these-counters-in-mobile{
+        display: none;
+    }
+}

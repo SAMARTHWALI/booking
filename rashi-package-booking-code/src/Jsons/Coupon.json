@@ -1,0 +1,57 @@
+[
+    {
+        "couponname": "1",
+        "packageid": "28",
+        "startdate": "2025-05-01 00:00:00",
+        "enddate": "2025-05-31 00:00:00",
+        "flat": 1,
+        "value": 1000,
+        "status": 1,
+        "discription": "Discount on drink purchases upto 80%",
+        "condition": "Minimum purchase 2000"
+    },
+    {
+        "couponname": "FOOD2025",
+        "packageid": "1",
+        "startdate": "2025-05-01 00:00:00",
+        "enddate": "2025-05-31 00:00:00",
+        "flat": 0,
+        "value": 1000,
+        "status": 1,
+        "discription": "Discount on food purchases upto 70%",
+        "condition": "Minimum purchase 1500"
+    },
+    {
+        "couponname": "HELLO2025",
+        "packageid": "1",
+        "startdate": "2025-05-01 00:00:00",
+        "enddate": "2025-05-31 00:00:00",
+        "flat": 0,
+        "value": 1000,
+        "status": 1,
+        "discription": "Discount on snacks purchases upto 10%",
+        "condition": "Minimum purchase 500"
+    },
+    {
+        "couponname": "GOOD2025",
+        "packageid": "1",
+        "startdate": "2025-05-01 00:00:00",
+        "enddate": "2025-05-31 00:00:00",
+        "flat": 0,
+        "value": 1000,
+        "status": 1,
+        "discription": "Discount on Food purchases upto 40%",
+        "condition": "Minimum purchase 500"
+    },
+    {
+        "couponname": "GOOD2025",
+        "packageid": "1",
+        "startdate": "2025-05-01 00:00:00",
+        "enddate": "2025-05-31 00:00:00",
+        "flat": 0,
+        "value": 1000,
+        "status": 1,
+        "discription": "Discount on activity purchases upto 30%",
+        "condition": "Minimum purchase 1000"
+    }
+]

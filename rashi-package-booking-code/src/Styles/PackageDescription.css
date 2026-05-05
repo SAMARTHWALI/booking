@@ -1,0 +1,188 @@
+.PackageDescription-container{
+    width: 56vw;
+}
+
+.PackageDescription-content-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* width: 100%; */
+    background-color: white;
+    padding: 1.5vw 2.75vw;
+
+    border-top-right-radius: 0.75vw;
+    border-bottom-left-radius: 0.75vw;
+    border-bottom-right-radius: 0.75vw;
+}
+
+.PackageDescription-content-description{
+    width: 53.04vw;
+    height: fit-content;
+    /* max-height: 3.5vw; */
+    border: 0.1px solid rgb(168, 164, 164);
+    background-color: white;
+    padding: 1vw 1.75vw;
+    border-radius: 1vw;
+    overflow-y: scroll;
+
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+    gap: 0.5vw;
+}
+
+.PackageDescription-content-description::-webkit-scrollbar {
+    display: none;
+  }
+
+.PackageDescription-content-description div{
+    font-size: 0.95vw;
+    background-color: white;
+}
+
+.PackageDescription-content-point-holder{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.PackageDescription-package-buttons-holder {
+    display: flex;
+}
+
+.PackageDescription-pointer-image{
+    height: 0.68vw;
+    width: 0.68vw;
+    background-color: white;
+}
+  
+  .PackageDescription-package-button {
+    background-color: #D6A73A;
+    color: white;
+    border-left: 1px solid #ffffff;
+    border-right: 1px solid #ffffff;
+    border-top: none;
+    border-bottom: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 1.025vw;
+    transition: background-color 0.3s, color 0.3s;
+  }
+  
+  .PackageDescription-package-button.selected {
+    background-color: white;
+    color: black;
+  }
+  
+  .PackageDescription-package-button.first {
+    border-top-left-radius: 0.85vw; /* First button gets left top border radius */
+    border-left: none;
+}
+  
+  .PackageDescription-package-button.last {
+    border-top-right-radius: 0.85vw; /* Last button gets right top border radius */
+    border-right: none;
+  }
+
+  .PackageDescription-package-button.highlighted {
+  background-color: #FFA500; /* orangeish color */
+  color: white;
+  font-weight: bold;
+}
+
+.PackageDescription-package-button.highlighted.selected {
+    background-color: white;
+    color: black;
+  }
+  
+  /* .PackageDescription-package-button:hover {
+    background-color: #f0f0f0;
+    color: black;
+  } */
+   
+  @media (max-width: 1025px) and (orientation: portrait) {
+    .PackageDescription-container {
+      width: 75vw;
+    }
+    .PackageDescription-content-description {
+      width: 75vw;
+      height: 6vw;
+    }
+    .PackageDescription-package-button{
+        font-size: 1.7vw;
+        padding: 0.9vw 2vw;
+    }
+    .PackageDescription-content-description div {
+      font-size: 1.5vw;
+    }
+  }
+
+
+
+  @media(max-width:480px){
+    .PackageDescription-container{
+      width: 95vw;
+      border: 0.4vw solid #E1D2B1;
+      border-radius: 3vw;
+    }
+    .PackageDescription-package-buttons-holder{
+      padding: 2vw;
+      background-color: white;
+      border-top-left-radius: 3vw;
+      border-top-right-radius: 3vw;
+      padding-top: 2vw;
+      padding-bottom: 2vw;
+      padding-left: 1.25vw;
+      padding-right: 1.25vw;
+      justify-content: space-between;
+    }
+
+    .PackageDescription-package-button {
+      background-color: white;
+      color: black;
+    }
+    .PackageDescription-package-button.selected,
+    .PackageDescription-package-button.highlighted.selected {
+      background-color: #D6A73A;
+      color: white;
+      border-radius: 50px;
+    }
+    .PackageDescription-content-container{
+      width: auto;
+      border-top-right-radius: 0;
+      border-bottom-left-radius: 3vw;
+      border-bottom-right-radius: 3vw;
+      background-color: #E1D2B1;
+    }
+    .PackageDescription-package-button{
+      font-size: 3vw;
+      padding: 0;
+      width: 31.7vw;
+      height: 10vw;
+    }
+    .PackageDescription-content-description{
+      width: 100%;
+      /* height: 25vw; */
+      padding-top: 3vw;
+      height: fit-content;
+      background-color: #E1D2B1;
+      border-color: transparent;
+
+    }
+    .PackageDescription-content-description div{
+      font-size: 3.5vw;
+      display: flex;
+      background-color: #E1D2B1;
+      color: #8B572A;
+    }
+    .PackageDescription-pointer-image {
+      height: 2.68vw;
+      width: 2.68vw;
+      background-color: #E1D2B1;
+      margin-bottom: 6vw;
+    }
+    
+    
+  }

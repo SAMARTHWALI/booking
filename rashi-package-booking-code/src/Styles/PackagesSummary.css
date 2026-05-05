@@ -1,0 +1,108 @@
+.PackageSummary-icon{
+    height: 1vw;
+    width: 1vw;
+}
+
+.PackageSummary-container{
+    box-sizing: border-box;
+    background-color: white;
+    width: 100%;
+    height: fit-content;
+    border-radius: 1.15vw;
+    padding: 1.4vw 1.65vw;
+    font-size: 0.9vw;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: column;
+    gap: 0.5vw;
+}
+
+.Summary-container-bottom-packages-summary-holder{
+  box-sizing: border-box;
+  overflow-y: scroll;
+  word-break: break-word;
+  width: 100%;
+  padding: 0.5vw 0.75vw;
+  min-height: 6vw;
+  max-height: 8vw;
+  background-color: #f8f8f8;
+  border: 0.15px solid rgb(168, 164, 164);
+  border-radius: 0.75vw;
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE and Edge */
+
+  font-size: 0.9vw;
+
+
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 0.5vw;
+
+  padding-top: 0vw;
+}
+
+.Summary-container-category-section{
+  margin-top: -0.25vw;
+}
+
+.Summary-container-bottom-packages-summary-holder::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera */
+}
+
+
+@media (max-width: 1025px) and (orientation: portrait) {
+  .PackageSummary-container {
+    width: 75vw;
+    height: 25vw;
+    padding: 3vw;
+
+    gap: 1vw;
+  }
+  .PackageSummary-icon{
+    height: 3vw;
+    width: 3vw;
+  }
+  .CouponCode-header-sub-1 {
+    font-size: 2vw;
+    gap: 1vw;
+  }
+  .Summary-container-bottom-packages-summary-holder {
+    font-size: 1.5vw;
+  }
+  .Summary-container-bottom-packages-summary-holder {
+    min-height: 15vw;
+  }
+}
+
+@media(max-width:480px){
+  .PackageSummary-container {
+    border-radius: 3vw;
+    width: 95vw;
+    height: 50vw;
+            padding-left: 4vw;
+        padding-right: 4vw;
+        padding-bottom: 4vw;
+  }
+  .PackageSummary-icon{
+    height: 5vw;
+    width: 5vw;
+  }
+  .CouponCode-header-sub-1 {
+    font-size: 4vw;
+    gap: 4vw;
+  }
+  .Summary-container-bottom-packages-summary-holder {
+    min-height: 33vw;
+    font-size: 3.5vw;
+    font-weight: 200;
+    padding: 2.5vw 2.75vw;
+    border-radius: 3vw;
+  }
+  .CouponCode-header-section {
+    padding-top: 2vw;
+    padding-bottom:  2vw;
+  }
+}

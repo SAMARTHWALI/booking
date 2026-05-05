@@ -1,0 +1,614 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400;500;600;700;800;900&display=swap');
+.InitialPage-Container {
+    overflow: hidden;
+    /* overflow-y: scroll; */
+    box-sizing: border-box;
+    height: 100vh;
+    width: 100vw;
+    background-image: url('./Assets/InitialPage/InitialPagebg.png');
+    background-size: cover;         /* Makes the image cover the entire container */
+    background-position: center;    /* Centers the image */
+    background-repeat: no-repeat;   /* Prevents tiling */
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 5vw;
+}
+.InitialPage-Headings{
+    /* position: absolute; */
+    margin-top: 6.5vw;
+    margin-left: 7.75vw;
+}
+.InitialPage-Heading-1{
+    font-family: 'Montserrat';
+    font-weight: 500;
+    color: white;
+    font-size: 1vw;
+    margin-bottom: 1vw;
+    text-transform: uppercase;
+}
+.InitialPage-Heading-2{
+    font-family: 'Montserrat';
+    font-weight: 600;
+    color: white;
+    font-size: 3vw;
+    width: 35vw;
+    margin-bottom: 2.5vw;
+}
+.InitialPage-Heading-3{
+    font-family: 'Montserrat';
+    font-weight: 500;
+    color: white;
+    font-size: 1.5vw;
+    text-transform: uppercase;
+}
+.InitialPage-Resort-Selection-Blocks{
+    display: flex;
+    margin-left: 7.75vw;
+    margin-top: 5vw;
+    gap: 1vw;
+    transition: 0.5s;
+}
+.InitialPage-Resort-box-shill,.InitialPage-Resort-box-guha {
+    width: 13vw;
+    height: 5vw;
+    border-radius: 0.5vw;
+    display: flex;
+    align-items: center;
+    gap: 0.5vw;
+    color: #023F76;
+    transition: 0.5s;
+}
+.InitialPage-Resort-box-shill:hover,
+.InitialPage-Resort-box-guha:hover{
+  transform: scale(1.05);
+  cursor: pointer;
+  transition: 0.5s;
+}
+
+.InitialPage-Resort-box-shill,
+.InitialPage-Resort-box-guha{
+    background: rgba(255, 255, 255, 0.7);  /* Transparent white background */
+    border: 0.1vw solid rgba(255, 255, 255, 0.5); /* Semi-transparent white border */
+    backdrop-filter: blur(2px);            /* Frosted glass effect */
+    -webkit-backdrop-filter: blur(10px);    /* For Safari support */
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1); /* Soft shadow for depth */
+}
+
+
+.InitialPage-Resort-logo-shill{
+    margin-left: 1vw;
+    height: 3vw;
+    width: 3vw;
+    background-image: url('./Assets/InitialPage/shillandara-logo.png');
+    background-size: cover;         /* Makes the image cover the entire container */
+    background-position: center;    /* Centers the image */
+    background-repeat: no-repeat;   /* Prevents tiling */
+}
+.InitialPage-Resort-logo-guha{
+    margin-left: 1vw;
+    height: 3vw;
+    width: 3vw;
+    background-image: url('./Assets/InitialPage/Guhantara-logo.png');
+    background-size: cover;         /* Makes the image cover the entire container */
+    background-position: center;    /* Centers the image */
+    background-repeat: no-repeat;   /* Prevents tiling */
+}
+.InitialPage-Resort-Details-heading-1{
+    font-family: 'Montserrat';
+    font-weight: 500;
+    font-size: 1.1vw;
+}
+.InitialPage-Resort-Details-heading-2{
+    font-family: 'Montserrat';
+    font-weight: 400;
+    font-size: 0.7vw;
+}
+.InitialPage-Booking-Selection-box-placer{
+    margin-top: 4vw;
+    position: absolute;
+    bottom: 4vw;
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    border-radius: 1vw;
+}
+.InitialPage-Booking-Selection-box{
+    height: 9vw;
+    width: 85%;
+    border-radius: 1vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.1);  /* Transparent white background */
+    border: 0.1vw solid rgba(255, 255, 255, 0.2); /* Semi-transparent white border */
+    backdrop-filter: blur(2px);            /* Frosted glass effect */
+    -webkit-backdrop-filter: blur(10px);    /* For Safari support */
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+}
+.InitialPage-Booking-Selection-box-InnerInside{
+    /* height: 5vw; */
+    width: 95%;
+    display: flex;
+    justify-content: space-between;
+}
+.InitialPage-Booking-Selection-box-InnerInside-Placer{
+    display: flex;
+}
+.InitialPage-Dropdown-container {
+  width: 33vw;
+  position: relative;
+  font-family: 'Poppins', sans-serif;
+}
+
+.InitialPage-Dropdown-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 5vw;
+  border: 1px solid #e0e0e0;
+  border-top-left-radius: 0.5vw;
+  border-bottom-left-radius: 0.5vw;
+  background-color: #fff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.InitialPage-Dropdown-icon-text {
+  display: flex;
+  align-items: center;
+}
+
+.InitialPage-Dropdown-house-icon {
+    height: 2vw;
+  margin-left: 1vw;
+  margin-right: 1vw;
+}
+
+.InitialPage-Dropdown-text-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.InitialPage-Dropdown-label {
+  font-size: 1vw;
+  font-family: 'Poppins';
+  color: #7d879c;
+    font-weight: 200;
+}
+
+.InitialPage-Dropdown-selected {
+    font-family: 'Poppins';
+  font-size: 1.2vw;
+  font-weight: 500;
+  color: #3c4858;
+}
+
+.InitialPage-Dropdown-arrow {
+  font-size: 2vw;
+  color: #7d879c;
+  margin-right: 0.5vw;
+  transition: transform 0.2s ease;
+}
+
+.InitialPage-Dropdown-arrow.open {
+  transform: rotate(180deg);
+}
+
+.InitialPage-Dropdown-menu {
+  position: absolute;
+  top: -150%;
+  left: 0;
+  width: 100%;
+  background-color: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 0.5vw;
+  margin-top: 5px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  z-index: 1000;
+  transform: translateY(1vw);
+  opacity: 0;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+  pointer-events: none;
+}
+
+.InitialPage-Dropdown-menu.show {
+  top: -150%;
+  transform: translateY(0);
+  opacity: 1;
+  pointer-events: auto;
+}
+
+
+.InitialPage-Dropdown-item {
+  padding: 1vw;
+  cursor: pointer;
+  font-size: 1vw;
+  color: #3c4858;
+}
+
+.InitialPage-Dropdown-item:hover {
+  background-color: #f5f5f5;
+  border-radius: 0.5vw;
+}
+
+.InitialPage-Datepicker-container {
+    font-family: 'Poppins', sans-serif;
+    position: relative;
+    width: 33vw;
+}
+
+.InitialPage-Datepicker-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 5vw;
+    border: 1px solid #e0e0e0;
+    border-top-right-radius: 0.5vw;
+    border-bottom-right-radius: 0.5vw;
+    background-color: #fff;
+    cursor: pointer;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.InitialPage-Datepicker-icon-text {
+  display: flex;
+  align-items: center;
+}
+
+.InitialPage-Datepicker-calendar-icon {
+    height: 2vw;
+  color: #7d879c;
+  margin-right: 1vw;
+  margin-left: 1vw;
+}
+
+.InitialPage-Datepicker-input {
+  border: none;
+  outline: none;
+  background: transparent; 
+  font-family: 'Poppins';
+  font-size: 1vw;
+  font-weight: 600;
+  color: #3c4858;
+}
+
+.InitialPage-Datepicker-text-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.InitialPage-Datepicker-label {
+  font-size: 1vw;
+    font-family: 'Poppins';
+  color: #7d879c;
+  font-weight: 200;
+}
+
+.InitialPage-Datepicker-selected {
+  font-size: 1.2vw;
+  font-weight: 600;
+  color: #3c4858;
+    font-family: 'Poppins';
+
+}
+
+.InitialPage-Datepicker-custom {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.InitialPage-Datepicker-hidden {
+  opacity: 0;
+  width: 20px;
+  height: 20px;
+  position: absolute;
+  right: 0;
+  cursor: pointer;
+}
+
+.InitialPage-Datepicker-arrow {
+  font-size: 2vw;
+  margin-right: 0.5vw;
+  color: #7d879c;
+  pointer-events: none;
+}
+.InitialPage-Datepicker-hidden-wrapper {
+  display: none;
+}
+
+/* Chrome, Safari, Edge */
+.InitialPage-Datepicker-input::-webkit-calendar-picker-indicator {
+  display: none;
+  -webkit-appearance: none;
+}
+
+/* Firefox */
+.InitialPage-Datepicker-input {
+  appearance: none;
+  -moz-appearance: none;
+}
+
+.InitialPage-SearchBtn{
+    height: 5vw;
+    width: 12vw;
+    font-size: 1.2vw;
+    font-weight: 700;
+    color: white;
+    border: none;
+    border-radius: 0.5vw;
+    font-family: 'Poppins';
+    background-color: #D6A73A;
+}
+
+.InitialPage-SearchBtn {
+    background-color: #D6A73A;
+    font-size: 1vw;
+    font-weight: 500;
+    padding: 1vw;
+    color: white;
+    border: none;
+    border-radius: 0.5vw;
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.InitialPage-SearchBtn:hover {
+    background-color: #e4b849;
+    transform: translateY(-0.2vw);
+    box-shadow: 0 0.4vw 1vw rgba(0, 0, 0, 0.2);
+}
+
+.IntitialPage-Main-Box{
+  display: flex;
+  justify-content: space-between;
+  flex-direction: row;
+}
+
+.InitialPage-Carousel-Container{
+  display: none;
+  align-items: flex-end;
+  justify-content: flex-end;
+
+  margin-right: 7.5vw;
+  margin-top: 6vw;
+}
+
+@media(max-width: 1024px) and (orientation: portrait){
+  .InitialPage-Container {
+    align-items: center;
+    justify-content: center;
+    height: fit-content;
+
+    padding-top: 10vw;
+    padding-bottom: 10vw;
+
+    overflow-x: hidden;
+  }
+  .InitialPage-Headings{
+    /* position: absolute; */
+    margin-top:0;
+    margin-left: 0;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.IntitialPage-Main-Box{
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+}
+
+.InitialPage-Carousel-Container{
+  display: none;
+  align-items: center;
+  justify-content: center;
+
+  margin-right:0vw;
+  margin-top:10vw;
+}
+
+  .InitialPage-Heading-1{
+    font-size: 2vw;
+    letter-spacing: 2px;
+  }
+  .InitialPage-Heading-2{
+    font-size: 6vw;
+    text-align: center;
+    width: 60%;
+  }
+  .InitialPage-Heading-3{
+    font-size: 3vw;
+  }
+  .InitialPage-Resort-Selection-Blocks{
+    margin-left: 0;
+    gap: 4vw;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .InitialPage-Resort-box-shill,.InitialPage-Resort-box-guha {
+    width: 30vw;
+    height: 10vw;
+    gap: 2vw;
+    border-radius: 2vw;
+  }
+  .InitialPage-Resort-logo-shill,.InitialPage-Resort-logo-guha{
+    height: 7vw;
+    width: 7vw;
+  }
+  .InitialPage-Resort-Details-heading-1{
+    font-size: 2.5vw;
+  }
+  .InitialPage-Resort-Details-heading-2{
+    font-size: 1.7vw;
+  }
+  .InitialPage-Booking-Selection-box-placer{
+    position: static;
+  }
+  .InitialPage-Booking-Selection-box{
+    margin-top: 5vw;
+    height:50vw;
+    width: 75vw;
+    border-radius: 2vw;
+  }
+  .InitialPage-Booking-Selection-box-InnerInside{
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  .InitialPage-Booking-Selection-box-InnerInside-Placer{
+    flex-direction: column;
+    gap: 2vw;
+  }
+ .InitialPage-Dropdown-container{
+    width: 70vw;
+  }
+  .InitialPage-Datepicker-container{
+    width: 70vw;
+  }
+  .InitialPage-Dropdown-header,.InitialPage-Datepicker-header{
+    height: 15vw;
+    border-radius: 2vw;
+  }
+  .InitialPage-Dropdown-house-icon,.InitialPage-Datepicker-calendar-icon{
+    height: 5vw;
+  }
+  .InitialPage-Dropdown-label,.InitialPage-Datepicker-label{
+    font-size: 3vw;
+  }
+  .InitialPage-Dropdown-selected{
+    font-size: 2.5vw;
+  }
+  .InitialPage-Dropdown-icon-text,.InitialPage-Datepicker-icon-text{
+    gap: 2vw;
+    margin-left: 1vw;
+  }
+  .InitialPage-SearchBtn{
+    margin-top: 3vw;
+    font-size:3.5vw;
+    height: 10vw;
+    width: 70vw;
+    border-radius: 2vw;
+  }
+}
+@media(max-width:820px){
+  .InitialPage-Container{
+    height: 110vh;
+  }
+}
+@media(max-width: 480px){
+  .InitialPage-Container {
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 0;
+    padding-top: 0;
+  }
+  .InitialPage-Container{
+    height: 100vh;
+  }
+  .InitialPage-Headings{
+    /* position: absolute; */
+    margin-top:0;
+    margin-left: 0;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+  .InitialPage-Heading-1{
+    font-size: 3vw;
+    letter-spacing: 2px;
+  }
+  .InitialPage-Heading-2{
+    font-size: 8vw;
+    text-align: center;
+    width: 90%;
+  }
+  .InitialPage-Heading-3{
+    font-size: 4vw;
+  }
+  .InitialPage-Resort-Selection-Blocks{
+    margin-left: 0;
+    gap: 4vw;
+  }
+  .InitialPage-Resort-box-shill,.InitialPage-Resort-box-guha {
+    width: 40vw;
+    height: 15vw;
+    gap: 2vw;
+    border-radius: 2vw;
+  }
+  .InitialPage-Resort-logo-shill,.InitialPage-Resort-logo-guha{
+    height: 10vw;
+    width: 10vw;
+  }
+  .InitialPage-Resort-Details-heading-1{
+    font-size: 3.5vw;
+  }
+  .InitialPage-Resort-Details-heading-2{
+    font-size: 2vw;
+  }
+  .InitialPage-Booking-Selection-box-placer{
+    position: static;
+  }
+  .InitialPage-Booking-Selection-box{
+    margin-top: 5vw;
+    height:50vw;
+    width: 85vw;
+    border-radius: 2vw;
+  }
+  .InitialPage-Booking-Selection-box-InnerInside{
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  .InitialPage-Booking-Selection-box-InnerInside-Placer{
+    flex-direction: column;
+    gap: 2vw;
+  }
+ .InitialPage-Dropdown-container{
+    width: 80vw;
+  }
+  .InitialPage-Datepicker-container{
+    width: 80vw;
+  }
+  .InitialPage-Dropdown-header,.InitialPage-Datepicker-header{
+    height: 15vw;
+    border-radius: 2vw;
+  }
+  .InitialPage-Dropdown-house-icon,.InitialPage-Datepicker-calendar-icon{
+    height: 7vw;
+  }
+  .InitialPage-Dropdown-label,.InitialPage-Datepicker-label{
+    font-size: 3.5vw;
+  }
+  .InitialPage-Dropdown-selected{
+    font-size: 3vw;
+  }
+  .InitialPage-Dropdown-icon-text,.InitialPage-Datepicker-icon-text{
+    gap: 2vw;
+    margin-left: 1vw;
+  }
+  .InitialPage-SearchBtn{
+    margin-top: 3vw;
+    font-size:3.5vw;
+    height: 10vw;
+    width: 80vw;
+    border-radius: 2vw;
+  }
+  /* .IntitialPage-Main-Box{
+    flex-direction: column-reverse;
+  } */
+  .IntitialPage-Main-Box{
+    flex-direction: column-reverse;
+  }
+  .InitialPage-Carousel-Container{
+    display: none;
+    margin-bottom: 10vw;
+  }
+}

@@ -1,0 +1,81 @@
+.cancellation-container {
+  display: flex;
+  align-items: flex-start;
+  padding: 2vw;
+  background-color: #ffffff;
+  border-radius: 0.5vw;
+  /* max-width: 80vw; */
+}
+
+.cancellation-icon {
+  margin-right: 2vw;
+  height: 3vw;
+  width: 3vw;
+}
+
+
+.cancellation-content {
+  flex: 1;
+}
+
+.cancellation-title {
+  font-size: 1.2vw;
+  font-weight: 600;
+  margin-bottom: 0.6vw;
+  color: #1F2026;
+}
+
+.cancellation-text {
+  font-size: 0.9vw;
+  line-height: 1.6;
+  color: #1F2026;
+  margin-bottom: 0.8vw;
+}
+
+.cancellation-link {
+  font-size: 1vw;
+  font-weight: 500;
+  color: #d49e15;
+  cursor: pointer;
+}
+
+  @media (max-width: 1025px) and (orientation: portrait) {
+  
+    .cancellation-container {
+      width: 71vw;
+          flex-direction: column;
+      gap: 1vw;
+      border-radius: 1vw;
+    }
+    .cancellation-icon {
+      margin-right: 2vw;
+      height: 3vw;
+      width: 3vw;
+    }
+    .cancellation-title{
+      font-size: 2vw
+    }
+    .cancellation-text {
+      font-size: 1.5vw;
+    }
+  }
+
+@media(max-width:480px){
+  .cancellation-container {
+    width: 85vw;
+    border-radius: 2vw;
+    padding: 5vw;
+    gap: 3vw;
+  }
+  .cancellation-icon {
+    margin-right: 2vw;
+    height: 7vw;
+    width: 7vw;
+  }
+  .cancellation-title{
+    font-size: 4.5vw
+  }
+  .cancellation-text {
+    font-size: 3vw;
+  }
+}
